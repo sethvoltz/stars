@@ -61,26 +61,26 @@ Total starred repositories: `589`
 
   - [aanno/k2pdfopt](https://github.com/aanno/k2pdfopt) -  (⭐️4)
   - [agausmann/qmk_firmware](https://github.com/agausmann/qmk_firmware) - keyboard controller firmware for Atmel AVR USB family \[*GNU GPLv2*\] (⭐️7)
-  - [arendst/Tasmota](https://github.com/arendst/Tasmota) - Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at \[*GNU GPLv3*\] (⭐️25076)
+  - [arendst/Tasmota](https://github.com/arendst/Tasmota) - Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at \[*GNU GPLv3*\] (⭐️25079)
   - [asmvik/yabai](https://github.com/asmvik/yabai) - A tiling window manager for macOS based on binary space partitioning \[*MIT License*\] (⭐️29907)
-  - [b4winckler/macvim](https://github.com/b4winckler/macvim) - Vim - the text editor - for Mac OS X (⭐️5027)
+  - [b4winckler/macvim](https://github.com/b4winckler/macvim) - Vim - the text editor - for Mac OS X (⭐️5026)
   - [borgel/sympetrum-v3](https://github.com/borgel/sympetrum-v3) - The Dragonfly badge as seen at DEFCON26 (⭐️21)
   - [CanBusHack/2017carhackingvillagebadge](https://github.com/CanBusHack/2017carhackingvillagebadge) - Def Con 2017 Car Hacking Village Badge \[*GNU GPLv3*\] (⭐️45)
   - [ciniml/WireGuard-ESP32-Arduino](https://github.com/ciniml/WireGuard-ESP32-Arduino) - WireGuard implementation for ESP32 Arduino (⭐️972)
   - [dakhnod/FakeTag](https://github.com/dakhnod/FakeTag) - firmware for nRF51 chips that is coincidentally compatible with the FindMy (AirTag) ecosystem \[*MIT License*\] (⭐️476)
-  - [dankamongmen/notcurses](https://github.com/dankamongmen/notcurses) - blingful character graphics/TUI library. definitely not curses. (⭐️4795)
+  - [dankamongmen/notcurses](https://github.com/dankamongmen/notcurses) - blingful character graphics/TUI library. definitely not curses. (⭐️4796)
   - [Dhertz/words-date-pebble-watchface](https://github.com/Dhertz/words-date-pebble-watchface) - Words + Date pebble watch face (⭐️4)
   - [emreyolcu/discrete-scroll](https://github.com/emreyolcu/discrete-scroll) - Fix for macOS's unnecessary scroll wheel acceleration \[*MIT License*\] (⭐️964)
-  - [espruino/Espruino](https://github.com/espruino/Espruino) - The Espruino JavaScript interpreter - Official Repo (⭐️2986)
+  - [espruino/Espruino](https://github.com/espruino/Espruino) - The Espruino JavaScript interpreter - Official Repo (⭐️2987)
   - [evansm7/pico-mac](https://github.com/evansm7/pico-mac) - Run the popular umac emulator right on your Pi Pico! (⭐️822)
-  - [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency. (⭐️20189)
+  - [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency. (⭐️20193)
   - [fulldecent/system-bus-radio](https://github.com/fulldecent/system-bus-radio) - Transmits AM radio on computers without radio transmitting hardware. \[*MIT License*\] (⭐️6742)
   - [gabonator/LA104](https://github.com/gabonator/LA104) - LA104 logic analyser alternative firmware and experiments \[*MIT License*\] (⭐️602)
   - [glowfishAPI/httpsclient-particle](https://github.com/glowfishAPI/httpsclient-particle) - An httpsclient implementation for particle.io's photon \[*GNU GPLv2*\] (⭐️68)
   - [gnosek/nginx-upstream-fair](https://github.com/gnosek/nginx-upstream-fair) - The fair load balancer module for nginx (⭐️490)
   - [google/pebble](https://github.com/google/pebble) - This is the latest version of the internal repository from Pebble Technology providing the software to run on Pebble watches. Proprietary source code has been removed from this repository and it will not compile as-is. This is for information only. \[*Apache License 2.0*\] (⭐️4957)
-  - [HomeACcessoryKid/ESP8266-HomeKit](https://github.com/HomeACcessoryKid/ESP8266-HomeKit) - HomeKit server Native on ESP8266_RTOS with an API approach \[*Apache License 2.0*\] (⭐️485)
-  - [hrvach/deskhop](https://github.com/hrvach/deskhop) - Fast Desktop Switching Device \[*GNU GPLv3*\] (⭐️7987)
+  - [HomeACcessoryKid/ESP8266-HomeKit](https://github.com/HomeACcessoryKid/ESP8266-HomeKit) - HomeKit server Native on ESP8266_RTOS with an API approach \[*Apache License 2.0*\] (⭐️484)
+  - [hrvach/deskhop](https://github.com/hrvach/deskhop) - Fast Desktop Switching Device \[*GNU GPLv3*\] (⭐️7988)
   - [Jozer99/ESP32-Epaper-Weather-Display](https://github.com/Jozer99/ESP32-Epaper-Weather-Display) - Weather Station designed for the Lilygo T5 4.7 inch Epaper Development Platform \[*GNU GPLv3*\] (⭐️36)
   - [Katharine/pebble-stopwatch](https://github.com/Katharine/pebble-stopwatch) - Basic stopwatch for the Pebble. (⭐️47)
   - [ku1ik/stderred](https://github.com/ku1ik/stderred) - stderr in red \[*MIT License*\] (⭐️1025)
@@ -93,18 +93,18 @@ Total starred repositories: `589`
   - [mchck/mchck](https://github.com/mchck/mchck) - MC HCK, the small and cheap microcontroller board! (⭐️267)
   - [mcknly/breadboard-os](https://github.com/mcknly/breadboard-os) - A firmware platform aimed at quick prototyping, built around FreeRTOS and a feature-packed CLI \[*MIT License*\] (⭐️602)
   - [mdbtools/mdbtools](https://github.com/mdbtools/mdbtools) - MDB Tools - Read Access databases on *nix \[*GNU GPLv2*\] (⭐️1192)
-  - [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) - A new lightweight, hybrid routing mesh protocol for packet radios \[*MIT License*\] (⭐️4263)
+  - [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) - A new lightweight, hybrid routing mesh protocol for packet radios \[*MIT License*\] (⭐️4268)
   - [mmalecki/qmk_rc](https://github.com/mmalecki/qmk_rc) - Remote control for your QMK-powered keyboard (⭐️62)
   - [moflo/homekit-particle](https://github.com/moflo/homekit-particle) - HomeKit non-commercial wifi accessory kit for Particle / Photo \[*MIT License*\] (⭐️30)
   - [mvp/uhubctl](https://github.com/mvp/uhubctl) - uhubctl - USB hub per-port power control (⭐️2904)
-  - [nasa/cFS](https://github.com/nasa/cFS) - The Core Flight System (cFS) \[*Apache License 2.0*\] (⭐️1616)
+  - [nasa/cFS](https://github.com/nasa/cFS) - The Core Flight System (cFS) \[*Apache License 2.0*\] (⭐️1618)
   - [okyeron/neotrellis-monome](https://github.com/okyeron/neotrellis-monome) - DIY neotrellis monome grid (⭐️244)
   - [pebble-dev/pebble-firmware](https://github.com/pebble-dev/pebble-firmware) - Codebase for firmware that runs on Pebble smartwatches. (⭐️1254)
   - [pebble-dev/RebbleOS](https://github.com/pebble-dev/RebbleOS) - open source operating system for low-power smartwatches (⭐️589)
   - [pixelmatix/SmartMatrix_Fadecandy](https://github.com/pixelmatix/SmartMatrix_Fadecandy) - Port of Fadecandy firmware to run on SmartMatrix (⭐️14)
   - [PostHog/DeskHog](https://github.com/PostHog/DeskHog) - The developer toy that brings developers joy. \[*MIT License*\] (⭐️497)
   - [PromyLOPh/pianobar](https://github.com/PromyLOPh/pianobar) - Repository moved to codeberg.org, see below. (⭐️1758) *Archived!*
-  - [redis/redis](https://github.com/redis/redis) - For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. (⭐️77929)
+  - [redis/redis](https://github.com/redis/redis) - For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. (⭐️77937)
   - [RedoXyde/cec2usb](https://github.com/RedoXyde/cec2usb) - HDMI CEC to USB keyboard device (⭐️51)
   - [rubaidh/zetta](https://github.com/rubaidh/zetta) - ZFS bindings for Ruby \[*MIT License*\] (⭐️13)
   - [sethvoltz/glove80-zmk-config](https://github.com/sethvoltz/glove80-zmk-config) - This repo is the official configuration of the MoErgo Glove80 wireless split contoured keyboard. Use it to develop your own keymap and easily build your own ZMK firmware to run on your Glove80. \[*MIT License*\] (⭐️1)
@@ -112,13 +112,13 @@ Total starred repositories: `589`
   - [Timeular/nobe-usb](https://github.com/Timeular/nobe-usb) -  \[*MIT License*\] (⭐️2)
   - [toprakdeviren/msf](https://github.com/toprakdeviren/msf) - Swift language lexer, parser, semantic \[*MIT License*\] (⭐️338)
   - [tsuraan/Jerasure](https://github.com/tsuraan/Jerasure) - Github repo for Jerasure Library - C Implementation of Reed-Solomon coding (⭐️314)
-  - [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) - Playground (and dump) of stuff I make or modify for the Flipper Zero \[*GNU GPLv3*\] (⭐️17958)
-  - [usetrmnl/trmnl-firmware](https://github.com/usetrmnl/trmnl-firmware) - TRMNL ePaper device firmware \[*GNU GPLv3*\] (⭐️1230)
+  - [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) - Playground (and dump) of stuff I make or modify for the Flipper Zero \[*GNU GPLv3*\] (⭐️17966)
+  - [usetrmnl/trmnl-firmware](https://github.com/usetrmnl/trmnl-firmware) - TRMNL ePaper device firmware \[*GNU GPLv3*\] (⭐️1231)
   - [valdanylchuk/breezybox](https://github.com/valdanylchuk/breezybox) - mini shell for esp32 \[*MIT License*\] (⭐️207)
   - [wolfSSL/wolfip](https://github.com/wolfSSL/wolfip) - Lightweight TCP/IP stack with no dynamic memory allocations \[*GNU GPLv3*\] (⭐️522)
   - [yarrick/iodine](https://github.com/yarrick/iodine) - Official git repo for iodine dns tunnel \[*ISC License*\] (⭐️8053)
   - [zestyping/openpixelcontrol](https://github.com/zestyping/openpixelcontrol) - A simple stream protocol for controlling arrays of RGB lights. (⭐️359)
-  - [zmap/zmap](https://github.com/zmap/zmap) - ZMap is a fast single packet network scanner designed for Internet-wide network surveys. \[*Apache License 2.0*\] (⭐️6530) 
+  - [zmap/zmap](https://github.com/zmap/zmap) - ZMap is a fast single packet network scanner designed for Internet-wide network surveys. \[*Apache License 2.0*\] (⭐️6532) 
 
 **[⬆ back to top](#contents)**
 
@@ -127,15 +127,15 @@ Total starred repositories: `589`
   - [andycb/AdventurerClientDotNet](https://github.com/andycb/AdventurerClientDotNet) - A cross platform .NET library for communicating with the FlashForge Adventurer and Monoprice Voxel. \[*MIT License*\] (⭐️23)
   - [moserware/AES-Illustrated](https://github.com/moserware/AES-Illustrated) - An implementation of the Advanced Encryption Standard (AES) algorithm meant for study to go along with "A Stick Figure Guide to the Advanced Encryption Standard (AES)" blog post at www.moserware.com \[*MIT License*\] (⭐️428)
   - [philosowaffle/ambientweather-local-server](https://github.com/philosowaffle/ambientweather-local-server) - A server for receiving metrics from your local Ambient Weather Console and exposing them as Prometheus Metrics \[*GNU GPLv3*\] (⭐️49)
-  - [qmk/qmk_toolbox](https://github.com/qmk/qmk_toolbox) - A Toolbox companion for QMK Firmware \[*MIT License*\] (⭐️3133)
-  - [scrtwpns/mixbox](https://github.com/scrtwpns/mixbox) - Mixbox is a library for natural color mixing based on real pigments. (⭐️3531)
+  - [qmk/qmk_toolbox](https://github.com/qmk/qmk_toolbox) - A Toolbox companion for QMK Firmware \[*MIT License*\] (⭐️3134)
+  - [scrtwpns/mixbox](https://github.com/scrtwpns/mixbox) - Mixbox is a library for natural color mixing based on real pigments. (⭐️3532)
   - [sn4k3/UVtools](https://github.com/sn4k3/UVtools) - MSLA/DLP, file analysis, calibration, repair, conversion and manipulation \[*GNU AGPLv3*\] (⭐️1668) 
 
 **[⬆ back to top](#contents)**
 
 ## C++
 
-  - [0ldev/Politician](https://github.com/0ldev/Politician) - A versatile WiFi auditing swiss-knife for ESP32. Provides a professional C++ API for network discovery, performance testing, and security auditing. \[*MIT License*\] (⭐️124)
+  - [0ldev/Politician](https://github.com/0ldev/Politician) - A versatile WiFi auditing swiss-knife for ESP32. Provides a professional C++ API for network discovery, performance testing, and security auditing. \[*MIT License*\] (⭐️126)
   - [aaronsp777/megadecoder](https://github.com/aaronsp777/megadecoder) - Decoder for Linear Megacode Remotes (⭐️9)
   - [andrewchilicki/LumonMDR](https://github.com/andrewchilicki/LumonMDR) - Lumon's Macrodata Refinement application inspired by Apple TV's 'Severance'. (⭐️441)
   - [anthropics/claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy) - Reference and an example for the Bluetooth API for makers in Claude Cowork & Claude Code Desktop (⭐️2747)
@@ -155,16 +155,16 @@ Total starred repositories: `589`
   - [Edzelf/ESP32-Radio](https://github.com/Edzelf/ESP32-Radio) - Internet radio based on ESP32, VS1053 and a TFT screen. \[*GNU GPLv3*\] (⭐️1084)
   - [elechouse/PN532](https://github.com/elechouse/PN532) - NFC library for Arduino using PN532 (⭐️590)
   - [esologic/blinkbox](https://github.com/esologic/blinkbox) - A hardware test tool for working on addressable LED (ws2812, apa102c and other) projects (⭐️8)
-  - [esp8266/Arduino](https://github.com/esp8266/Arduino) - ESP8266 core for Arduino \[*GNU LGPLv2.1*\] (⭐️16733)
+  - [esp8266/Arduino](https://github.com/esp8266/Arduino) - ESP8266 core for Arduino \[*GNU LGPLv2.1*\] (⭐️16732)
   - [floe/CEC](https://github.com/floe/CEC) - Arduino library for HDMI CEC communication \[*GNU GPLv2*\] (⭐️190)
   - [FlyingSamson/SpaceMouseTool](https://github.com/FlyingSamson/SpaceMouseTool) - A tool to manipulate the camera of Cura using a space mouse \[*GNU AGPLv3*\] (⭐️17)
   - [gusgonnet/particle-fsm](https://github.com/gusgonnet/particle-fsm) - Port of the Arduino Finite State Machine library here: http://playground.arduino.cc/Code/FiniteStateMachine \[*GNU GPLv2*\] (⭐️27)
   - [h3labs/led-matrixd](https://github.com/h3labs/led-matrixd) - led-matrixd \[*GNU GPLv2*\] (⭐️2)
-  - [hirotakaster/MQTT](https://github.com/hirotakaster/MQTT) - MQTT for Photon, Spark Core (⭐️216)
+  - [hirotakaster/MQTT](https://github.com/hirotakaster/MQTT) - MQTT for Photon, Spark Core (⭐️215)
   - [HomeSpan/HomeSpan](https://github.com/HomeSpan/HomeSpan) - HomeKit Library for the Arduino-ESP32 \[*MIT License*\] (⭐️2240)
   - [hpcc-systems/HPCC-Platform](https://github.com/hpcc-systems/HPCC-Platform) - HPCC Systems (High Performance Computing Cluster) is an open source, massive parallel-processing computing platform for big data processing and analytics. (⭐️618)
   - [hzeller/rpi-matrix-pixelpusher](https://github.com/hzeller/rpi-matrix-pixelpusher) - PixelPusher protocol for LED matrix. \[*GNU GPLv3*\] (⭐️188)
-  - [hzeller/rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix) - Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED displays using Raspberry Pi GPIO \[*GNU GPLv2*\] (⭐️4415)
+  - [hzeller/rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix) - Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED displays using Raspberry Pi GPIO \[*GNU GPLv2*\] (⭐️4416)
   - [JakesMD/Yaydio](https://github.com/JakesMD/Yaydio) - A portable keycard music player for kids. \[*MIT License*\] (⭐️86)
   - [jaseg/gerbolyze](https://github.com/jaseg/gerbolyze) - Directly render SVG overlays into Gerber and Excellon files \[*GNU AGPLv3*\] (⭐️422)
   - [JeremySCook/RotaryControl](https://github.com/JeremySCook/RotaryControl) - Rotary control with PICO - work in progress. (⭐️26)
@@ -174,18 +174,18 @@ Total starred repositories: `589`
   - [m5stack/M5Unit-UHF-RFID](https://github.com/m5stack/M5Unit-UHF-RFID) - Contains M5Stack-UNIT UHF RFID series related case programs \[*MIT License*\] (⭐️38)
   - [Makuna/NeoPixelBus](https://github.com/Makuna/NeoPixelBus) - An Arduino NeoPixel support library supporting a large variety of individually addressable LEDs.  Please refer to the Wiki for more details.  Please use the GitHub Discussions to ask questions as the GitHub Issues feature is used for bug tracking.   \[*GNU LGPLv3*\] (⭐️1253)
   - [ManlyMorgan/Split-Flap-Display](https://github.com/ManlyMorgan/Split-Flap-Display) -  (⭐️90)
-  - [melihkoray/phosphor](https://github.com/melihkoray/phosphor) - Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer. \[*GNU GPLv3*\] (⭐️291)
-  - [meta/watchman](https://github.com/meta/watchman) - Watches files and records, or triggers actions, when they change.  \[*MIT License*\] (⭐️13783)
+  - [melihkoray/phosphor](https://github.com/melihkoray/phosphor) - Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer. \[*GNU GPLv3*\] (⭐️294)
+  - [meta/watchman](https://github.com/meta/watchman) - Watches files and records, or triggers actions, when they change.  \[*MIT License*\] (⭐️13785)
   - [MilovdZee/LEDCircleClock](https://github.com/MilovdZee/LEDCircleClock) - A clock with 241 RGB LEDs  \[*Apache License 2.0*\] (⭐️19)
-  - [mobile-shell/mosh](https://github.com/mobile-shell/mosh) - Mobile Shell \[*GNU GPLv3*\] (⭐️14710)
+  - [mobile-shell/mosh](https://github.com/mobile-shell/mosh) - Mobile Shell \[*GNU GPLv3*\] (⭐️14713)
   - [mrdunk/esp8266_mdns](https://github.com/mrdunk/esp8266_mdns) - mDNS queries and responses on esp8266 \[*MIT License*\] (⭐️79)
   - [numist/project-typewriter](https://github.com/numist/project-typewriter) - software side of the Brother teletypewriter project. (⭐️48) *Archived!*
-  - [openalpr/openalpr](https://github.com/openalpr/openalpr) - Automatic License Plate Recognition library \[*GNU AGPLv3*\] (⭐️11498)
+  - [openalpr/openalpr](https://github.com/openalpr/openalpr) - Automatic License Plate Recognition library \[*GNU AGPLv3*\] (⭐️11499)
   - [paeaetech/paeae](https://github.com/paeaetech/paeae) - Paeae Technologies GPL code (⭐️24)
   - [pat/sphinx](https://github.com/pat/sphinx) - Free open-source SQL full-text search engine \[*GNU GPLv2*\] (⭐️26)
   - [pixelmatix/SmartMatrix](https://github.com/pixelmatix/SmartMatrix) - SmartMatrix Library for Teensy 3, Teensy 4, and ESP32 (⭐️700)
   - [platformio/platformio-examples](https://github.com/platformio/platformio-examples) - PlatformIO Project Examples \[*Apache License 2.0*\] (⭐️704)
-  - [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements) - Karabiner-Elements is a powerful tool for customizing keyboards on macOS \[*The Unlicense*\] (⭐️23240)
+  - [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements) - Karabiner-Elements is a powerful tool for customizing keyboards on macOS \[*The Unlicense*\] (⭐️23246)
   - [PWRFLcreative/Spore](https://github.com/PWRFLcreative/Spore) - Spore WiFi LED module. Firmware and Hardware. \[*GNU GPLv3*\] (⭐️28)
   - [Rafaeljff/arduino-UHF_JRD4035-READER](https://github.com/Rafaeljff/arduino-UHF_JRD4035-READER) -  M5STACK JRD4035 UHF RFID Reader  directly compatible on ESP32 board  (⭐️4)
   - [raspberrypi/pico-tflmicro](https://github.com/raspberrypi/pico-tflmicro) - Pico TensorFlow Lite Port (⭐️760)
@@ -193,7 +193,7 @@ Total starred repositories: `589`
   - [s-marley/LEDMask](https://github.com/s-marley/LEDMask) - Arduino code using FastLED to display patterns on an irregular matrix (⭐️41)
   - [samyk/bgrid](https://github.com/samyk/bgrid) - wireless balloon LED network w/ATtiny24 + nRF24L01+ (PCB + firmware + TouchDesigner) (⭐️49)
   - [samyk/myo-osc](https://github.com/samyk/myo-osc) - OSC bridge for the Thalmic Myo gesture control armband (cross-platform) (⭐️80)
-  - [scottbez1/smartknob](https://github.com/scottbez1/smartknob) - Haptic input knob with software-defined endstops and virtual detents (⭐️22428)
+  - [scottbez1/smartknob](https://github.com/scottbez1/smartknob) - Haptic input knob with software-defined endstops and virtual detents (⭐️22429)
   - [SmingHub/Sming](https://github.com/SmingHub/Sming) - Sming - powerful  open source framework simplifying the creation of embedded C++ applications. \[*GNU LGPLv3*\] (⭐️1572)
   - [smpickett/particle_ssdp_server](https://github.com/smpickett/particle_ssdp_server) - Support for SSDP Network Discovery on the Particle IO system \[*MIT License*\] (⭐️7)
   - [tdenniston/bish](https://github.com/tdenniston/bish) - Bish is a language that compiles to Bash. It's designed to give shell scripting a more comfortable and modern feel. \[*MIT License*\] (⭐️1488)
@@ -206,7 +206,7 @@ Total starred repositories: `589`
 
 ## CSS
 
-  - [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) - Monospaced font family for user interface and coding environments \[*SIL Open Font License 1.1*\] (⭐️20469)
+  - [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) - Monospaced font family for user interface and coding environments \[*SIL Open Font License 1.1*\] (⭐️20470)
   - [aftertheflood/sparks](https://github.com/aftertheflood/sparks) - A typeface for creating sparklines in text without code. \[*SIL Open Font License 1.1*\] (⭐️2401)
   - [jlong/sass-bootstrap-defunct](https://github.com/jlong/sass-bootstrap-defunct) - This project has been superceeded by an official Bootstrap Sass port. Please use:  \[*Apache License 2.0*\] (⭐️2228) 
 
@@ -237,28 +237,28 @@ Total starred repositories: `589`
   - [bkero/external-dns-docker](https://github.com/bkero/external-dns-docker) - DNS Management Daemon to update DNS records based on Docker labels, inspired by k8s external-dns (⭐️4)
   - [boostsecurityio/poutine](https://github.com/boostsecurityio/poutine) - poutine, a supply chain vulnerability scanner for build pipelines \[*Apache License 2.0*\] (⭐️546)
   - [catilac/plistwatch](https://github.com/catilac/plistwatch) -  \[*MIT License*\] (⭐️206)
-  - [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) - CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. (⭐️32664)
+  - [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) - CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. (⭐️32672)
   - [crazy-max/ddns-route53](https://github.com/crazy-max/ddns-route53) - Dynamic DNS for Amazon Route 53 on a time-based schedule \[*MIT License*\] (⭐️424)
   - [distribution/distribution](https://github.com/distribution/distribution) - The toolkit to pack, ship, store, and deliver container content \[*Apache License 2.0*\] (⭐️10725)
-  - [dokku/dokku](https://github.com/dokku/dokku) - A docker-powered PaaS that helps you build and manage the lifecycle of applications \[*MIT License*\] (⭐️32265)
+  - [dokku/dokku](https://github.com/dokku/dokku) - A docker-powered PaaS that helps you build and manage the lifecycle of applications \[*MIT License*\] (⭐️32271)
   - [fiorix/freegeoip](https://github.com/fiorix/freegeoip) - IP geolocation web server (⭐️4928)
-  - [fogleman/primitive](https://github.com/fogleman/primitive) - Reproducing images with geometric primitives. \[*MIT License*\] (⭐️13637)
-  - [github/gh-skyline](https://github.com/github/gh-skyline) - A GitHub CLI extension to generate a 3D model of your GitHub contribution history \[*MIT License*\] (⭐️1390)
+  - [fogleman/primitive](https://github.com/fogleman/primitive) - Reproducing images with geometric primitives. \[*MIT License*\] (⭐️13638)
+  - [github/gh-skyline](https://github.com/github/gh-skyline) - A GitHub CLI extension to generate a 3D model of your GitHub contribution history \[*MIT License*\] (⭐️1391)
   - [hashicorp/consul-template](https://github.com/hashicorp/consul-template) - Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data. \[*Mozilla Public License 2.0*\] (⭐️4818)
   - [HoudiniGraphql/houdini](https://github.com/HoudiniGraphql/houdini) - The disappearing GraphQL framework \[*MIT License*\] (⭐️984)
   - [igrigorik/ga-beacon](https://github.com/igrigorik/ga-beacon) - Google Analytics collector-as-a-service (using GA measurement protocol). \[*MIT License*\] (⭐️3535)
   - [jcmturner/ddns](https://github.com/jcmturner/ddns) - Dynamic DNS using AWS API Gatway, Lambda and Route53 \[*Apache License 2.0*\] (⭐️9)
   - [kris-hansen/notion-cli-go](https://github.com/kris-hansen/notion-cli-go) - Manage Notion tasks from the command line \[*Apache License 2.0*\] (⭐️26)
   - [letsencrypt/boulder](https://github.com/letsencrypt/boulder) - An ACME-based certificate authority, written in Go.  \[*Mozilla Public License 2.0*\] (⭐️5808)
-  - [matryer/xbar](https://github.com/matryer/xbar) - Put the output from any script or program into your macOS Menu Bar (the BitBar reboot) \[*MIT License*\] (⭐️18087)
-  - [mbrt/gmailctl](https://github.com/mbrt/gmailctl) - Declarative configuration for Gmail filters \[*MIT License*\] (⭐️2219)
+  - [matryer/xbar](https://github.com/matryer/xbar) - Put the output from any script or program into your macOS Menu Bar (the BitBar reboot) \[*MIT License*\] (⭐️18088)
+  - [mbrt/gmailctl](https://github.com/mbrt/gmailctl) - Declarative configuration for Gmail filters \[*MIT License*\] (⭐️2220)
   - [nytlabs/streamtools](https://github.com/nytlabs/streamtools) - tools for working with streams of data \[*Apache License 2.0*\] (⭐️1311)
-  - [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee) - Read-only developer endpoint scanner for on-disk package, extension, and developer-tool metadata, built to check exposure to known software supply-chain compromises. \[*Apache License 2.0*\] (⭐️5198)
+  - [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee) - Read-only developer endpoint scanner for on-disk package, extension, and developer-tool metadata, built to check exposure to known software supply-chain compromises. \[*Apache License 2.0*\] (⭐️5201)
   - [progrium/localtunnel](https://github.com/progrium/localtunnel) - Expose localhost servers to the Internet \[*MIT License*\] (⭐️3224)
-  - [publicsuffix/list](https://github.com/publicsuffix/list) - The Public Suffix List \[*Mozilla Public License 2.0*\] (⭐️3060)
+  - [publicsuffix/list](https://github.com/publicsuffix/list) - The Public Suffix List \[*Mozilla Public License 2.0*\] (⭐️3065)
   - [ravenac95/sudolikeaboss](https://github.com/ravenac95/sudolikeaboss) - Get 1password access from iterm2 \[*MIT License*\] (⭐️1501) *Archived!*
   - [robertknight/1pass](https://github.com/robertknight/1pass) - 1Password command-line client (⭐️65)
-  - [turbot/steampipe](https://github.com/turbot/steampipe) - Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required. \[*GNU AGPLv3*\] (⭐️8038)
+  - [turbot/steampipe](https://github.com/turbot/steampipe) - Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required. \[*GNU AGPLv3*\] (⭐️8039)
   - [zakjan/cert-chain-resolver](https://github.com/zakjan/cert-chain-resolver) - SSL certificate chain resolver \[*MIT License*\] (⭐️808) 
 
 **[⬆ back to top](#contents)**
@@ -273,28 +273,28 @@ Total starred repositories: `589`
   - [jennhurn/website](https://github.com/jennhurn/website) -  (⭐️1)
   - [jeroenjanssens/data-science-at-the-command-line](https://github.com/jeroenjanssens/data-science-at-the-command-line) - Data Science at the Command Line (⭐️3981)
   - [jonasstrehle/supercookie](https://github.com/jonasstrehle/supercookie) - ⚠️ Browser fingerprinting via favicon! \[*MIT License*\] (⭐️7400)
-  - [opulo-inc/lumenpnp](https://github.com/opulo-inc/lumenpnp) - The LumenPnP is an open source pick and place machine. (⭐️3781)
+  - [opulo-inc/lumenpnp](https://github.com/opulo-inc/lumenpnp) - The LumenPnP is an open source pick and place machine. (⭐️3783)
   - [outdatedbrowser/outdated-browser](https://github.com/outdatedbrowser/outdated-browser) - A simple tool to identify and upgrade old browsers. \[*MIT License*\] (⭐️3482)
   - [propublica/upton](https://github.com/propublica/upton) - A batteries-included framework for easy web-scraping. Just add CSS! (Or do more.) \[*MIT License*\] (⭐️1594)
-  - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev (⭐️145339)
+  - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev (⭐️145413)
   - [signetica/SunRise](https://github.com/signetica/SunRise) - Library / C++ class for calculating sun rise/set events for Unix, Linux, Arduino. (⭐️26)
   - [sorccu/cufon](https://github.com/sorccu/cufon) - Fast text replacement with canvas and VML - no Flash or images required. \[*MIT License*\] (⭐️2066)
-  - [twitter/twemoji](https://github.com/twitter/twemoji) - Emoji for everyone. https://twemoji.twitter.com/ \[*MIT License*\] (⭐️17840) 
+  - [twitter/twemoji](https://github.com/twitter/twemoji) - Emoji for everyone. https://twemoji.twitter.com/ \[*MIT License*\] (⭐️17842) 
 
 **[⬆ back to top](#contents)**
 
 ## Haskell
 
-  - [PostgREST/postgrest](https://github.com/PostgREST/postgrest) - REST API for any Postgres database \[*MIT License*\] (⭐️27783)
+  - [PostgREST/postgrest](https://github.com/PostgREST/postgrest) - REST API for any Postgres database \[*MIT License*\] (⭐️27789)
   - [tidalcycles/Tidal](https://github.com/tidalcycles/Tidal) - Pattern language \[*GNU GPLv3*\] (⭐️2844) *Archived!* 
 
 **[⬆ back to top](#contents)**
 
 ## Java
 
-  - [Athou/commafeed](https://github.com/Athou/commafeed) - Google Reader inspired self-hosted personal RSS reader. \[*Apache License 2.0*\] (⭐️3660)
+  - [Athou/commafeed](https://github.com/Athou/commafeed) - Google Reader inspired self-hosted personal RSS reader. \[*Apache License 2.0*\] (⭐️3661)
   - [bruckhaus/challenges](https://github.com/bruckhaus/challenges) - Coding Challenges \[*MIT License*\] (⭐️4)
-  - [elastic/logstash](https://github.com/elastic/logstash) - Logstash - transport and process your logs, events, or other data (⭐️14988)
+  - [elastic/logstash](https://github.com/elastic/logstash) - Logstash - transport and process your logs, events, or other data (⭐️14987)
   - [home-climate-control/dz](https://github.com/home-climate-control/dz) - Home Climate Control Core: *the* Open Source multi-zone temperature and climate control system. \[*GNU GPLv3*\] (⭐️67)
   - [jprante/elasticsearch-index-termlist](https://github.com/jprante/elasticsearch-index-termlist) - Elasticsearch Index Termlist \[*Apache License 2.0*\] (⭐️118)
   - [MarkBryanMilligan/LanternPowerMonitor](https://github.com/MarkBryanMilligan/LanternPowerMonitor) - The Lantern Power Monitor is a Raspberry Pi service, Java Web Service, and Android application that allow you to monitor every electrical breaker in your house, regardless of how many panels or breakers you have. \[*GNU GPLv3*\] (⭐️93)
@@ -307,30 +307,30 @@ Total starred repositories: `589`
 
   - [Arubinu/pixoo-display](https://github.com/Arubinu/pixoo-display) -  (⭐️4)
   - [avajs/ava](https://github.com/avajs/ava) - Node.js test runner that lets you develop with confidence 🚀 \[*MIT License*\] (⭐️20822)
-  - [browsh-org/browsh](https://github.com/browsh-org/browsh) - A fully-modern text-based browser, rendering to TTY and browsers \[*GNU LGPLv2.1*\] (⭐️19150)
-  - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills \[*Creative Commons Attribution 4.0 International*\] (⭐️129720)
+  - [browsh-org/browsh](https://github.com/browsh-org/browsh) - A fully-modern text-based browser, rendering to TTY and browsers \[*GNU LGPLv2.1*\] (⭐️19151)
+  - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills \[*Creative Commons Attribution 4.0 International*\] (⭐️129732)
   - [claudiajs/claudia](https://github.com/claudiajs/claudia) - Deploy Node.js projects to AWS Lambda and API Gateway easily \[*MIT License*\] (⭐️3882)
   - [cloudflare-apps/smart-underline](https://github.com/cloudflare-apps/smart-underline) - Readable and beautiful underlines for every website. \[*MIT License*\] (⭐️733)
   - [coreyti/syncopate](https://github.com/coreyti/syncopate) - A very simple rich text editor (RTE) in jQuery and Disco (⭐️10)
-  - [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up! \[*GNU GPLv3*\] (⭐️6754)
+  - [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up! \[*GNU GPLv3*\] (⭐️6761)
   - [CyrisXD/Pwnagetty](https://github.com/CyrisXD/Pwnagetty) - Pwnagotchi automation - get your handshakes and convert in one go.  (⭐️208)
   - [dariusk/corpora](https://github.com/dariusk/corpora) - A collection of small corpuses of interesting data for the creation of bots and similar stuff. (⭐️5131)
   - [dat-ecosystem/dat](https://github.com/dat-ecosystem/dat) - :floppy_disk: peer-to-peer sharing & live syncronization of files via command line \[*Modified BSD License*\] (⭐️8213)
   - [davidmerfield/randomColor](https://github.com/davidmerfield/randomColor) - A tiny script for generating attractive colors \[*Creative Commons Zero v1.0 Universal*\] (⭐️6116)
   - [debug-js/debug](https://github.com/debug-js/debug) - A tiny JavaScript debugging utility modelled after Node.js core's debugging technique. Works in Node.js and web browsers \[*MIT License*\] (⭐️11470)
-  - [designmodo/Flat-UI](https://github.com/designmodo/Flat-UI) - Flat UI Free - Design Framework (html/css3/less/js). Flat UI is based on Bootstrap, a comfortable, responsive, and functional framework that simplifies the development of websites. \[*MIT License*\] (⭐️15300)
+  - [designmodo/Flat-UI](https://github.com/designmodo/Flat-UI) - Flat UI Free - Design Framework (html/css3/less/js). Flat UI is based on Bootstrap, a comfortable, responsive, and functional framework that simplifies the development of websites. \[*MIT License*\] (⭐️15299)
   - [developmentseed/openlayers_plus](https://github.com/developmentseed/openlayers_plus) - Additional tools and behaviors for OpenLayers. (⭐️64)
   - [devongovett/reader](https://github.com/devongovett/reader) - An API Compatible Replacement for Google Reader (⭐️351)
   - [diy/jquery-placeholder](https://github.com/diy/jquery-placeholder) - A jQuery plugin that polyfills the HTML5 "placeholder" attribute. (⭐️76)
   - [emilioforrer/haml_coffee_assets](https://github.com/emilioforrer/haml_coffee_assets) - Haml Coffee templates in the Rails asset pipeline or as Sprockets engine. \[*MIT License*\] (⭐️438)
-  - [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) - The iconic SVG, font, and CSS toolkit (⭐️77076)
+  - [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) - The iconic SVG, font, and CSS toolkit (⭐️77078)
   - [googlecreativelab/anypixel](https://github.com/googlecreativelab/anypixel) - A web-friendly way for anyone to build unusual displays \[*Apache License 2.0*\] (⭐️6426) *Archived!*
   - [gridgrid/grid](https://github.com/gridgrid/grid) - A highly scalable grid component written in javascript \[*MIT License*\] (⭐️29)
   - [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) - A professional front-end template for building fast, robust, and adaptable web apps or sites. \[*MIT License*\] (⭐️57720)
   - [hakimel/Ladda](https://github.com/hakimel/Ladda) - Buttons with built-in loading indicators. \[*MIT License*\] (⭐️7770)
   - [hubotio/hubot](https://github.com/hubotio/hubot) - A customizable life embetterment robot. \[*MIT License*\] (⭐️16797)
-  - [isaacHagoel/svelte-dnd-action](https://github.com/isaacHagoel/svelte-dnd-action) - An action based drag and drop container for Svelte \[*MIT License*\] (⭐️2132)
-  - [JakeChampion/fetch](https://github.com/JakeChampion/fetch) - A window.fetch JavaScript polyfill. \[*MIT License*\] (⭐️25802)
+  - [isaacHagoel/svelte-dnd-action](https://github.com/isaacHagoel/svelte-dnd-action) - An action based drag and drop container for Svelte \[*MIT License*\] (⭐️2133)
+  - [JakeChampion/fetch](https://github.com/JakeChampion/fetch) - A window.fetch JavaScript polyfill. \[*MIT License*\] (⭐️25801)
   - [jenslind/electron-positioner](https://github.com/jenslind/electron-positioner) - :pushpin: Helps positioning your electron windows. (⭐️243)
   - [jeromeetienne/jquery-qrcode](https://github.com/jeromeetienne/jquery-qrcode) - qrcode generation standalone (doesn't depend on external services) \[*MIT License*\] (⭐️4819)
   - [jipegit/OSXAuditor](https://github.com/jipegit/OSXAuditor) - OS X Auditor is a free Mac OS X computer forensics tool (⭐️3129)
@@ -353,12 +353,12 @@ Total starred repositories: `589`
   - [moxie0/Convergence](https://github.com/moxie0/Convergence) - An agile, distributed, and secure alternative to the Certificate Authority system. (⭐️634)
   - [NARKOZ/hacker-scripts](https://github.com/NARKOZ/hacker-scripts) - Based on a true story (⭐️49883)
   - [nasa/openmct](https://github.com/nasa/openmct) - A web based mission control framework.  (⭐️13246)
-  - [netbymatt/ws4kp](https://github.com/netbymatt/ws4kp) - A web-based WeatherStar 4000 \[*MIT License*\] (⭐️2100)
+  - [netbymatt/ws4kp](https://github.com/netbymatt/ws4kp) - A web-based WeatherStar 4000 \[*MIT License*\] (⭐️2101)
   - [nylas/nylas-mail](https://github.com/nylas/nylas-mail) - :love_letter: An extensible desktop mail app built on the modern web.  Forks welcome! \[*MIT License*\] (⭐️24717) *Archived!*
   - [ohmjs/ohm](https://github.com/ohmjs/ohm) - A library and language for building parsers, interpreters, compilers, etc. \[*MIT License*\] (⭐️5560)
   - [philhawksworth/social-image-generator](https://github.com/philhawksworth/social-image-generator) - A utility to generate the images for social networks on hawksworx.com (⭐️60)
   - [prettier/prettier](https://github.com/prettier/prettier) - Prettier is an opinionated code formatter. \[*MIT License*\] (⭐️52808)
-  - [qiao/PathFinding.js](https://github.com/qiao/PathFinding.js) - A comprehensive path-finding library for grid based games (⭐️8734)
+  - [qiao/PathFinding.js](https://github.com/qiao/PathFinding.js) - A comprehensive path-finding library for grid based games (⭐️8733)
   - [rails/jquery-ujs](https://github.com/rails/jquery-ujs) - Ruby on Rails unobtrusive scripting adapter for jQuery \[*MIT License*\] (⭐️2599)
   - [rawgraphs/rawgraphs-app](https://github.com/rawgraphs/rawgraphs-app) - A web interface to create custom vector-based visualizations on top of RAWGraphs core \[*Apache License 2.0*\] (⭐️9067)
   - [RelaxedJS/ReLaXed](https://github.com/RelaxedJS/ReLaXed) - Create PDF documents using web technologies \[*ISC License*\] (⭐️11790)
@@ -368,7 +368,7 @@ Total starred repositories: `589`
   - [ruiqimao/qmkbuilder](https://github.com/ruiqimao/qmkbuilder) - Online GUI for QMK Firmware \[*GNU GPLv3*\] (⭐️405)
   - [samyk/poisontap](https://github.com/samyk/poisontap) - Exploits locked/password protected computers over USB, drops persistent WebSocket-based backdoor, exposes internal router, and siphons cookies using Raspberry Pi Zero & Node.js. (⭐️6482)
   - [scripting/river5](https://github.com/scripting/river5) - A river-of-news RSS aggregator in JS running in Node. \[*MIT License*\] (⭐️433)
-  - [sdelements/lets-chat](https://github.com/sdelements/lets-chat) - Self-hosted chat app for small teams \[*MIT License*\] (⭐️9781) *Archived!*
+  - [sdelements/lets-chat](https://github.com/sdelements/lets-chat) - Self-hosted chat app for small teams \[*MIT License*\] (⭐️9782) *Archived!*
   - [sethvoltz/dotfiles](https://github.com/sethvoltz/dotfiles) - My dot files \[*MIT License*\] (⭐️12)
   - [shawnmclean/Idle.js](https://github.com/shawnmclean/Idle.js) - Javascript activity library for the browser. (away, idle, etc) (⭐️399)
   - [simap/Firestorm](https://github.com/simap/Firestorm) - Pixelblaze Firestorm is a centralized control console for Pixelblaze WiFi LED controllers (⭐️86)
@@ -380,7 +380,7 @@ Total starred repositories: `589`
   - [ssbc/ssb-db](https://github.com/ssbc/ssb-db) - A database of unforgeable append-only feeds, optimized for efficient replication for peer to peer protocols \[*MIT License*\] (⭐️1166)
   - [statsd/statsd](https://github.com/statsd/statsd) - Daemon for easy but powerful stats aggregation \[*MIT License*\] (⭐️18081)
   - [systemjs/systemjs](https://github.com/systemjs/systemjs) - Dynamic ES module loader \[*MIT License*\] (⭐️13077)
-  - [tj/commander.js](https://github.com/tj/commander.js) - node.js command-line interfaces made easy \[*MIT License*\] (⭐️28471)
+  - [tj/commander.js](https://github.com/tj/commander.js) - node.js command-line interfaces made easy \[*MIT License*\] (⭐️28469)
   - [topojson/topojson](https://github.com/topojson/topojson) - An extension of GeoJSON that encodes topology! 🌐 (⭐️4906)
   - [tubuarge/github-webhook-receiver](https://github.com/tubuarge/github-webhook-receiver) - Simple GitHub webhook receiver that runs shell scripts \[*Apache License 2.0*\] (⭐️1) *Archived!*
   - [webianproject/shell](https://github.com/webianproject/shell) - Webian Shell - A graphical shell for the web (desktop version) \[*GNU GPLv3*\] (⭐️136)
@@ -393,7 +393,7 @@ Total starred repositories: `589`
 
 ## Jupyter Notebook
 
-  - [AutodeskAILab/Fusion360GalleryDataset](https://github.com/AutodeskAILab/Fusion360GalleryDataset) - Data, tools, and documentation of the Fusion 360 Gallery Dataset (⭐️776)
+  - [AutodeskAILab/Fusion360GalleryDataset](https://github.com/AutodeskAILab/Fusion360GalleryDataset) - Data, tools, and documentation of the Fusion 360 Gallery Dataset (⭐️780)
   - [bencbartlett/3D-printed-mirror-array](https://github.com/bencbartlett/3D-printed-mirror-array) - 3D-printable hexagonal mirror array capable of reflecting sunlight into arbitrary patterns \[*MIT License*\] (⭐️2546)
   - [ocropus-archive/DUP-ocropy](https://github.com/ocropus-archive/DUP-ocropy) - Python-based tools for document analysis and OCR \[*Apache License 2.0*\] (⭐️3456) *Archived!* 
 
@@ -401,7 +401,7 @@ Total starred repositories: `589`
 
 ## Kotlin
 
-  - [librepods-org/librepods](https://github.com/librepods-org/librepods) - AirPods liberated from Apple's ecosystem. \[*GNU GPLv3*\] (⭐️31232)
+  - [librepods-org/librepods](https://github.com/librepods-org/librepods) - AirPods liberated from Apple's ecosystem. \[*GNU GPLv3*\] (⭐️31247)
   - [marshallrichards/VibeMonitor](https://github.com/marshallrichards/VibeMonitor) - Get notified when an appliance is done using a $30 phone as the sensor. Eventually ESPHome but for Android Smartphones. (⭐️48) 
 
 **[⬆ back to top](#contents)**
@@ -415,13 +415,13 @@ Total starred repositories: `589`
 
 ## MDX
 
-  - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) - 🗂 The essential checklist for modern web development, for humans and AI agents \[*MIT License*\] (⭐️74984) 
+  - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) - 🗂 The essential checklist for modern web development, for humans and AI agents \[*MIT License*\] (⭐️74997) 
 
 **[⬆ back to top](#contents)**
 
 ## Nunjucks
 
-  - [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) - A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore. \[*MIT License*\] (⭐️60822) 
+  - [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) - A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore. \[*MIT License*\] (⭐️60819) 
 
 **[⬆ back to top](#contents)**
 
@@ -436,7 +436,7 @@ Total starred repositories: `589`
   - [mxcl/Audioscrobbler.app](https://github.com/mxcl/Audioscrobbler.app) - Minimal, robust iTunes scrobbling (⭐️137)
   - [SamRothCA/Today-Scripts](https://github.com/SamRothCA/Today-Scripts) - A widget for running scripts in the Today View in OS X Yosemite's Notification Center (⭐️1553)
   - [tbrannam/Jason](https://github.com/tbrannam/Jason) - JSON viewer/editor for Mac OS X (⭐️110)
-  - [tonsky/AnyBar](https://github.com/tonsky/AnyBar) - OS X menubar status indicator \[*Eclipse Public License 1.0*\] (⭐️6036)
+  - [tonsky/AnyBar](https://github.com/tonsky/AnyBar) - OS X menubar status indicator \[*Eclipse Public License 1.0*\] (⭐️6037)
   - [triplef/LastHistory](https://github.com/triplef/LastHistory) - Interactive Visualization of Last.fm Listening Histories and Personal Streams \[*GNU GPLv2*\] (⭐️93) 
 
 **[⬆ back to top](#contents)**
@@ -455,23 +455,23 @@ Total starred repositories: `589`
 ## PHP
 
   - [astrobleem/askwolfram](https://github.com/astrobleem/askwolfram) - Amazon Echo Skill "Ask Wolfram" (⭐️31)
-  - [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) - Self-hosted collaborative plant management and tracking system for plant enthusiasts \[*MIT License*\] (⭐️1708)
+  - [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) - Self-hosted collaborative plant management and tracking system for plant enthusiasts \[*MIT License*\] (⭐️1709)
   - [j6s/shape-up-downloader](https://github.com/j6s/shape-up-downloader) -  \[*MIT License*\] (⭐️71)
-  - [xero/figlet-fonts](https://github.com/xero/figlet-fonts) - my collection of figlet / toilet ascii art fonts (⭐️1632)
+  - [xero/figlet-fonts](https://github.com/xero/figlet-fonts) - my collection of figlet / toilet ascii art fonts (⭐️1633)
   - [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder) - ZoneMinder is a free, open source Closed-circuit television software application developed for Linux which supports IP, USB and Analog cameras.  \[*GNU GPLv2*\] (⭐️6006) 
 
 **[⬆ back to top](#contents)**
 
 ## Python
 
-  - [9001/copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file \[*MIT License*\] (⭐️47608)
-  - [agittins/bermuda](https://github.com/agittins/bermuda) - Bermuda Bluetooth/BLE Triangulation / Trilateration for HomeAssistant \[*MIT License*\] (⭐️2207)
+  - [9001/copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file \[*MIT License*\] (⭐️47616)
+  - [agittins/bermuda](https://github.com/agittins/bermuda) - Bermuda Bluetooth/BLE Triangulation / Trilateration for HomeAssistant \[*MIT License*\] (⭐️2212)
   - [ajbrock/Neural-Photo-Editor](https://github.com/ajbrock/Neural-Photo-Editor) - A simple interface for editing natural photos with generative neural networks. \[*MIT License*\] (⭐️2068)
   - [allangood/rtlamr2mqtt](https://github.com/allangood/rtlamr2mqtt) - Docker container to send rtlamr readings to a mqtt broker \[*MIT License*\] (⭐️653)
   - [andys/qrscanner](https://github.com/andys/qrscanner) - Ruby Gem which wraps ZXing QR decoder library (C++) and ImageMagick (⭐️27)
-  - [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles ⚡️ \[*MIT License*\] (⭐️8042)
+  - [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles ⚡️ \[*MIT License*\] (⭐️8044)
   - [apenwarr/sshuttle](https://github.com/apenwarr/sshuttle) - Wrong project!  You should head over to http://github.com/sshuttle/sshuttle (⭐️8845)
-  - [ArgeliusLabs/Chasing-Your-Tail-NG](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG) - MUCH Improved version of the Python Chasing Your Tail Tool to help you determine if you're being followed \[*MIT License*\] (⭐️2554)
+  - [ArgeliusLabs/Chasing-Your-Tail-NG](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG) - MUCH Improved version of the Python Chasing Your Tail Tool to help you determine if you're being followed \[*MIT License*\] (⭐️2556)
   - [awslabs/route53-dynamic-dns-with-lambda](https://github.com/awslabs/route53-dynamic-dns-with-lambda) - A Dynamic DNS system built with API Gateway, Lambda & Route 53.  \[*Apache License 2.0*\] (⭐️533)
   - [baudneo/hass_virtual_mrt](https://github.com/baudneo/hass_virtual_mrt) - HASS integration to calculate the MRT and T_op of a room for a better look at your thermal comfort. (⭐️7)
   - [benevpi/PicoPythonHub75](https://github.com/benevpi/PicoPythonHub75) -  \[*GNU GPLv3*\] (⭐️45)
@@ -484,22 +484,22 @@ Total starred repositories: `589`
   - [danielfernau/unifi-protect-video-downloader](https://github.com/danielfernau/unifi-protect-video-downloader) - Tool for downloading footage from a local UniFi Protect system \[*MIT License*\] (⭐️515)
   - [DataDog/dd-agent](https://github.com/DataDog/dd-agent) - Datadog Agent Version 5 (⭐️1329)
   - [davea/sonoff-mqtt](https://github.com/davea/sonoff-mqtt) - MicroPython scripts to control Sonoff/ESP8266 using MQTT \[*BSD 2-Clause "Simplified" License*\] (⭐️59)
-  - [dbcli/pgcli](https://github.com/dbcli/pgcli) - Postgres CLI with autocompletion and syntax highlighting \[*Modified BSD License*\] (⭐️13467)
+  - [dbcli/pgcli](https://github.com/dbcli/pgcli) - Postgres CLI with autocompletion and syntax highlighting \[*Modified BSD License*\] (⭐️13466)
   - [derHeinz/divoom-adapter](https://github.com/derHeinz/divoom-adapter) - Implementation of divoom-aurabox \[*GNU GPLv3*\] (⭐️205) *Archived!*
-  - [dfd-tud/deda](https://github.com/dfd-tud/deda) -  \[*GNU GPLv3*\] (⭐️2683)
+  - [dfd-tud/deda](https://github.com/dfd-tud/deda) -  \[*GNU GPLv3*\] (⭐️2684)
   - [divegeek/uscode](https://github.com/divegeek/uscode) - The United States Code (⭐️915) *Archived!*
-  - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. (⭐️380076)
+  - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. (⭐️380208)
   - [dupontgu/retro-ipod-spotify-client](https://github.com/dupontgu/retro-ipod-spotify-client) - The software that powers the sPot: a 4th generation "Click Wheel" iPod with a full Spotify client. \[*Apache License 2.0*\] (⭐️1050)
   - [EngineersNeedArt/SystemSix](https://github.com/EngineersNeedArt/SystemSix) - e-Ink Calendar (⭐️606)
   - [erikcw/pycirculate](https://github.com/erikcw/pycirculate) - A Python wrapper library for interacting with the Anova 2 over Bluetooth LE on Linux. (⭐️65)
-  - [fatihak/InkyPi](https://github.com/fatihak/InkyPi) - E-Ink Display with a Raspberry Pi and a Web Interface to customize and update the display with various plugins \[*GNU GPLv3*\] (⭐️4299)
+  - [fatihak/InkyPi](https://github.com/fatihak/InkyPi) - E-Ink Display with a Raspberry Pi and a Web Interface to customize and update the display with various plugins \[*GNU GPLv3*\] (⭐️4301)
   - [ghoff/oathotp](https://github.com/ghoff/oathotp) - Online oath (hotp) validator running on google app engine \[*GNU GPLv2*\] (⭐️3)
   - [giovi321/ios-backup-machine](https://github.com/giovi321/ios-backup-machine) - Offline, portable and automatic iPhone backup system \[*MIT License*\] (⭐️511)
   - [guanqun/git-punchcard-plot](https://github.com/guanqun/git-punchcard-plot) - a tool to visualize the time distribution of commits (⭐️171)
   - [guyc/py-gaugette](https://github.com/guyc/py-gaugette) - Python library to support building hardware gadgets with the Raspberry Pi and BeagleBone Black \[*GNU LGPLv3*\] (⭐️123)
-  - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. \[*Apache License 2.0*\] (⭐️81929)
+  - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. \[*Apache License 2.0*\] (⭐️81985)
   - [Hexxeh/libpebble](https://github.com/Hexxeh/libpebble) - Interact with your Pebble from any device \[*MIT License*\] (⭐️452)
-  - [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first. \[*Apache License 2.0*\] (⭐️92814)
+  - [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first. \[*Apache License 2.0*\] (⭐️92829)
   - [HoroTW/pixoo-awesome](https://github.com/HoroTW/pixoo-awesome) - Uses the pixoo-client to display interactive data (custom clock, cpu load, ram, git status, ....) on a Pixoo-Max. (⭐️31)
   - [ilektrojohn/creepy](https://github.com/ilektrojohn/creepy) - A geolocation OSINT tool. Offers geolocation information gathering through social networking platforms. \[*GNU GPLv3*\] (⭐️1513)
   - [Iletee/kuvastin](https://github.com/Iletee/kuvastin) - An E Ink art piece that displays daily AI art inspired by your calendar (⭐️10)
@@ -507,23 +507,23 @@ Total starred repositories: `589`
   - [ivan-marchand/openflaps](https://github.com/ivan-marchand/openflaps) - Open-source 3D-printed split-flap display: a Raspberry Pi Pico W with a WiFi web UI drives ATtiny84 character modules over I²C. Includes firmware, STL models, PCB files and an illustrated build guide. \[*MIT License*\] (⭐️180)
   - [jcrocholl/rostock](https://github.com/jcrocholl/rostock) - Delta robot 3D printer. (⭐️223)
   - [jesolem/PCV](https://github.com/jesolem/PCV) - Open source Python module for computer vision \[*BSD 2-Clause "Simplified" License*\] (⭐️1959)
-  - [keshavdv/unifi-cam-proxy](https://github.com/keshavdv/unifi-cam-proxy) - Enable non-Ubiquiti cameras to work with Unifi NVR \[*MIT License*\] (⭐️1878)
-  - [kizniche/Mycodo](https://github.com/kizniche/Mycodo) - An environmental monitoring and regulation system \[*GNU GPLv3*\] (⭐️3311)
+  - [keshavdv/unifi-cam-proxy](https://github.com/keshavdv/unifi-cam-proxy) - Enable non-Ubiquiti cameras to work with Unifi NVR \[*MIT License*\] (⭐️1879)
+  - [kizniche/Mycodo](https://github.com/kizniche/Mycodo) - An environmental monitoring and regulation system \[*GNU GPLv3*\] (⭐️3312)
   - [liberatedsystems/RNode_Firmware_CE](https://github.com/liberatedsystems/RNode_Firmware_CE) - RNode is an open, free and flexible digital radio interface with many uses \[*GNU GPLv3*\] (⭐️268)
   - [linuz/LongRangeReader](https://github.com/linuz/LongRangeReader) -  \[*GNU GPLv3*\] (⭐️168)
   - [lizadaly/nanogenmo2014](https://github.com/lizadaly/nanogenmo2014) - Seraphs: Procedurally generated Voynich Manuscript, produced for NaNoGenMo 2014 \[*Creative Commons Zero v1.0 Universal*\] (⭐️112) *Archived!*
-  - [lra/mackup](https://github.com/lra/mackup) - Backup and keep your application settings in sync. \[*GNU GPLv3*\] (⭐️15365)
+  - [lra/mackup](https://github.com/lra/mackup) - Backup and keep your application settings in sync. \[*GNU GPLv3*\] (⭐️15367)
   - [mailgun/talon](https://github.com/mailgun/talon) -  \[*Apache License 2.0*\] (⭐️1352)
   - [makermusings/fauxmo](https://github.com/makermusings/fauxmo) - Emulated Belkin WeMo devices that work with the Amazon Echo \[*MIT License*\] (⭐️520)
-  - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - Open-source vacuum robot cleaner \[*Apache License 2.0*\] (⭐️13364)
-  - [mattward5500/fusion-modeling-agent](https://github.com/mattward5500/fusion-modeling-agent) - Claude skill and Autodesk Fusion assembly reference workflow \[*MIT License*\] (⭐️31)
+  - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - Open-source vacuum robot cleaner \[*Apache License 2.0*\] (⭐️13372)
+  - [mattward5500/fusion-modeling-agent](https://github.com/mattward5500/fusion-modeling-agent) - Claude skill and Autodesk Fusion assembly reference workflow \[*MIT License*\] (⭐️48)
   - [mooz/percol](https://github.com/mooz/percol) - adds flavor of interactive filtering to the traditional pipe concept of UNIX shell (⭐️3317)
   - [msanders/cider](https://github.com/msanders/cider) - Hassle-free bootstrapping with Homebrew. \[*MIT License*\] (⭐️836) *Archived!*
   - [MyrikLD/LeafBus](https://github.com/MyrikLD/LeafBus) -  \[*MIT License*\] (⭐️36)
   - [mzucker/noteshrink](https://github.com/mzucker/noteshrink) - Convert scans of handwritten notes to beautiful, compact PDFs \[*MIT License*\] (⭐️4836)
-  - [newren/git-filter-repo](https://github.com/newren/git-filter-repo) - Quickly rewrite git repository history (filter-branch replacement) (⭐️13620)
-  - [newsapps/beeswithmachineguns](https://github.com/newsapps/beeswithmachineguns) - A utility for arming (creating) many bees (micro EC2 instances) to attack (load test) targets (web applications). \[*MIT License*\] (⭐️6635)
-  - [nhnifong/cranebot3-firmware](https://github.com/nhnifong/cranebot3-firmware) - Code for a household crane robot \[*Apache License 2.0*\] (⭐️225)
+  - [newren/git-filter-repo](https://github.com/newren/git-filter-repo) - Quickly rewrite git repository history (filter-branch replacement) (⭐️13623)
+  - [newsapps/beeswithmachineguns](https://github.com/newsapps/beeswithmachineguns) - A utility for arming (creating) many bees (micro EC2 instances) to attack (load test) targets (web applications). \[*MIT License*\] (⭐️6636)
+  - [nhnifong/cranebot3-firmware](https://github.com/nhnifong/cranebot3-firmware) - Code for a household crane robot \[*Apache License 2.0*\] (⭐️226)
   - [noDRM/DeDRM_tools](https://github.com/noDRM/DeDRM_tools) - DeDRM tools for ebooks (⭐️10528)
   - [pdxhs/gpt-4-slack-bot-integration](https://github.com/pdxhs/gpt-4-slack-bot-integration) - A Slack bot integration powered by OpenAI's GPT-4 model, with a significant portion of its code written by GPT-4 itself, designed to provide assistance and information on a wide range of topics, customizable for any community or workspace. \[*MIT License*\] (⭐️2)
   - [pebble/libpebble](https://github.com/pebble/libpebble) - Interact with your Pebble from any device \[*MIT License*\] (⭐️134)
@@ -534,13 +534,13 @@ Total starred repositories: `589`
   - [qutebrowser/qutebrowser](https://github.com/qutebrowser/qutebrowser) - A keyboard-driven, vim-like browser based on Python and Qt. \[*GNU GPLv3*\] (⭐️11798)
   - [rdpoor/rigol-grab](https://github.com/rdpoor/rigol-grab) - Capture Rigol DS1054Z Oscilloscope display as a .png file \[*MIT License*\] (⭐️136)
   - [romkey/give-me-a-sign](https://github.com/romkey/give-me-a-sign) - LED matrix info sign coded in Circuit Python, intended for maker and hackerspaces. \[*MIT License*\] (⭐️4)
-  - [rsms/inter](https://github.com/rsms/inter) - The Inter font family \[*SIL Open Font License 1.1*\] (⭐️20179)
+  - [rsms/inter](https://github.com/rsms/inter) - The Inter font family \[*SIL Open Font License 1.1*\] (⭐️20180)
   - [rss-sync/corpus](https://github.com/rss-sync/corpus) - A corpus of RSS feed data. (⭐️29)
-  - [saltstack/salt](https://github.com/saltstack/salt) - Software to automate the management and configuration of infrastructure and applications at scale. \[*Apache License 2.0*\] (⭐️15802)
+  - [saltstack/salt](https://github.com/saltstack/salt) - Software to automate the management and configuration of infrastructure and applications at scale. \[*Apache License 2.0*\] (⭐️15803)
   - [sebest/airthings_wave_plus_exporter](https://github.com/sebest/airthings_wave_plus_exporter) - Prometheus exporter for Airthings Wave Plus (Indoor air quality plus radon) \[*MIT License*\] (⭐️3)
   - [sethvoltz/tasmota-firmware-server](https://github.com/sethvoltz/tasmota-firmware-server) - Simple OTA firmware server for Tasmota devices (⭐️1)
-  - [sivel/speedtest-cli](https://github.com/sivel/speedtest-cli) - Command line interface for testing internet bandwidth using speedtest.net \[*Apache License 2.0*\] (⭐️14027) *Archived!*
-  - [smittix/intercept](https://github.com/smittix/intercept) - iNTERCEPT, a free and open-source platform that unites the best signal intelligence tools into a single, accessible interface. \[*Apache License 2.0*\] (⭐️2515)
+  - [sivel/speedtest-cli](https://github.com/sivel/speedtest-cli) - Command line interface for testing internet bandwidth using speedtest.net \[*Apache License 2.0*\] (⭐️14026) *Archived!*
+  - [smittix/intercept](https://github.com/smittix/intercept) - iNTERCEPT, a free and open-source platform that unites the best signal intelligence tools into a single, accessible interface. \[*Apache License 2.0*\] (⭐️2516)
   - [stevenbennett/Open-Task-Light](https://github.com/stevenbennett/Open-Task-Light) - Components for making the Open Task Light \[*MIT License*\] (⭐️1100)
   - [TheMariday/marimapper](https://github.com/TheMariday/marimapper) - An addressable LED 3D mapper \[*GNU GPLv3*\] (⭐️266)
   - [TomWhitwell/SlowMovie](https://github.com/TomWhitwell/SlowMovie) -  \[*MIT License*\] (⭐️413)
@@ -562,18 +562,18 @@ Total starred repositories: `589`
   - [applidium/Cracking-Siri](https://github.com/applidium/Cracking-Siri) - Files we used to reverse-engineer Siri (⭐️575)
   - [benschwarz/bonsai](https://github.com/benschwarz/bonsai) - A tiny static web site generator \[*MIT License*\] (⭐️293)
   - [diaspora/diaspora](https://github.com/diaspora/diaspora) - A privacy-aware, distributed, open source social network. \[*GNU AGPLv3*\] (⭐️13647)
-  - [discourse/discourse](https://github.com/discourse/discourse) - A platform for community discussion. Free, open, simple. \[*GNU GPLv2*\] (⭐️48188)
+  - [discourse/discourse](https://github.com/discourse/discourse) - A platform for community discussion. Free, open, simple. \[*GNU GPLv2*\] (⭐️48187)
   - [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine) - EventMachine: fast, simple event-processing library for Ruby programs (⭐️4282)
   - [fugalh/rosc](https://github.com/fugalh/rosc) - OpenSound Control for Ruby (⭐️16)
-  - [gollum/gollum](https://github.com/gollum/gollum) - A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content. \[*MIT License*\] (⭐️14365)
-  - [jekyll/jekyll](https://github.com/jekyll/jekyll) - :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby \[*MIT License*\] (⭐️51824)
+  - [gollum/gollum](https://github.com/gollum/gollum) - A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content. \[*MIT License*\] (⭐️14364)
+  - [jekyll/jekyll](https://github.com/jekyll/jekyll) - :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby \[*MIT License*\] (⭐️51823)
   - [jontg/Chronodex](https://github.com/jontg/Chronodex) - Automatically Generate a Chronodex graphic of your day \[*MIT License*\] (⭐️7)
   - [jontg/kindle-weather](https://github.com/jontg/kindle-weather) - A collection of moving parts necessary to display stuff on my jailbroken Kindle DX (⭐️6)
   - [plamoni/SiriProxy](https://github.com/plamoni/SiriProxy) - A (tampering) proxy server for Apple's Siri \[*GNU GPLv3*\] (⭐️2109) *Archived!*
   - [relevance/tarantula](https://github.com/relevance/tarantula) - a big hairy fuzzy spider that crawls your site, wreaking havoc \[*MIT License*\] (⭐️444)
   - [rrrene/sparkr](https://github.com/rrrene/sparkr) - ▁▂▃▅▂▇ in Ruby (and your shell) \[*MIT License*\] (⭐️151)
   - [sj26/mailcatcher](https://github.com/sj26/mailcatcher) - Catches mail and serves it through a dream. (⭐️6784)
-  - [skwp/dotfiles](https://github.com/skwp/dotfiles) - YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen \[*BSD 2-Clause "Simplified" License*\] (⭐️6967)
+  - [skwp/dotfiles](https://github.com/skwp/dotfiles) - YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen \[*BSD 2-Clause "Simplified" License*\] (⭐️6968)
   - [southwolf/pebble_tools](https://github.com/southwolf/pebble_tools) - Some useful tools to hack Pebble (⭐️18)
   - [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator) - Manage complex tmux sessions easily \[*MIT License*\] (⭐️13747)
   - [usetrmnl/terminus](https://github.com/usetrmnl/terminus) - The flagship TRMNL BYOS application. \[*MIT License*\] (⭐️813) 
@@ -583,27 +583,27 @@ Total starred repositories: `589`
 ## Rust
 
   - [anima-engine/mrusty](https://github.com/anima-engine/mrusty) - mruby safe bindings for Rust \[*Mozilla Public License 2.0*\] (⭐️205)
-  - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. \[*Apache License 2.0*\] (⭐️26854)
-  - [block/buzz](https://github.com/block/buzz) - A hive mind communication platform \[*Apache License 2.0*\] (⭐️38055)
+  - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. \[*Apache License 2.0*\] (⭐️26919)
+  - [block/buzz](https://github.com/block/buzz) - A hive mind communication platform \[*Apache License 2.0*\] (⭐️38071)
   - [boustrophedon/eink-esp-weather-display](https://github.com/boustrophedon/eink-esp-weather-display) - code for weather display using waveshare esp32 and 7.5" epaper display (⭐️154)
   - [dixonwille/aws-ddns](https://github.com/dixonwille/aws-ddns) - AWS API Gateway and Lambda DDNS provider using Rust (⭐️10)
   - [dkdc-io/imessage](https://github.com/dkdc-io/imessage) - OSS iMessage MCP server. Works with Claude Code and Codex CLI (my fork that adds async channels). (⭐️1) *Archived!*
   - [hid-io/hid-io-core](https://github.com/hid-io/hid-io-core) - HID-IO Library and Daemon \[*GNU GPLv3*\] (⭐️72)
-  - [ifd3f/caligula](https://github.com/ifd3f/caligula) - A user-friendly, lightweight TUI for disk imaging \[*GNU GPLv3*\] (⭐️2488)
+  - [ifd3f/caligula](https://github.com/ifd3f/caligula) - A user-friendly, lightweight TUI for disk imaging \[*GNU GPLv3*\] (⭐️2490)
   - [jamsocket/plane](https://github.com/jamsocket/plane) - A distributed system for running WebSocket services at scale. (⭐️2030)
-  - [mfontanini/presenterm](https://github.com/mfontanini/presenterm) - A markdown terminal slideshow tool \[*BSD 2-Clause "Simplified" License*\] (⭐️9028)
+  - [mfontanini/presenterm](https://github.com/mfontanini/presenterm) - A markdown terminal slideshow tool \[*BSD 2-Clause "Simplified" License*\] (⭐️9029)
   - [obi1kenobi/trustfall](https://github.com/obi1kenobi/trustfall) - A query engine for any combination of data sources. Query your files and APIs as if they were databases! \[*Apache License 2.0*\] (⭐️2902)
   - [p2panda/p2panda](https://github.com/p2panda/p2panda) - All the things a panda needs (⭐️607)
   - [petergeneric/unifi-protect-remux](https://github.com/petergeneric/unifi-protect-remux) - Convert Ubiquiti's proprietary .ubv files into standard MP4 files (⭐️344)
   - [samjohnduke/kiyoctl](https://github.com/samjohnduke/kiyoctl) - Razer Kiyo Pro control panel for macOS — UVC + Razer extension unit controls with live preview, no Synapse, no sudo (⭐️1)
   - [ShenMian/tracker](https://github.com/ShenMian/tracker) - A terminal-based real-time satellite tracking and orbit prediction application. \[*Apache License 2.0*\] (⭐️335)
-  - [storytold/designcraft](https://github.com/storytold/designcraft) - DesignCraft: An open-source page and layout design editor written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️5553)
-  - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️84175)
-  - [storytold/soundcraft](https://github.com/storytold/soundcraft) - SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust \[*Apache License 2.0*\] (⭐️4767)
-  - [storytold/vectorcraft](https://github.com/storytold/vectorcraft) - VectorCraft: An open-source vector art tool written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️12484)
-  - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) - One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked against theory. For engineers and AI agents alike. Free, forever. \[*Apache License 2.0*\] (⭐️1003)
-  - [tangency-labs/solidcore](https://github.com/tangency-labs/solidcore) - A Rust port of NVIDIA's SMLib B-rep kernel (CAD subset): safe, deterministic, wasm-compatible \[*Apache License 2.0*\] (⭐️576)
-  - [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. \[*Apache License 2.0*\] (⭐️21062)
+  - [storytold/designcraft](https://github.com/storytold/designcraft) - DesignCraft: An open-source page and layout design editor written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️5563)
+  - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️84286)
+  - [storytold/soundcraft](https://github.com/storytold/soundcraft) - SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust \[*Apache License 2.0*\] (⭐️4782)
+  - [storytold/vectorcraft](https://github.com/storytold/vectorcraft) - VectorCraft: An open-source vector art tool written from scratch in pure Rust \[*Apache License 2.0*\] (⭐️12507)
+  - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) - One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked against theory. For engineers and AI agents alike. Free, forever. \[*Apache License 2.0*\] (⭐️1017)
+  - [tangency-labs/solidcore](https://github.com/tangency-labs/solidcore) - A Rust port of NVIDIA's SMLib B-rep kernel (CAD subset): safe, deterministic, wasm-compatible \[*Apache License 2.0*\] (⭐️578)
+  - [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. \[*Apache License 2.0*\] (⭐️21225)
   - [thecasualcoder/gg](https://github.com/thecasualcoder/gg) - A tool to manage multiple git repositories \[*MIT License*\] (⭐️79)
   - [tobilg/polyglot](https://github.com/tobilg/polyglot) - Rust/Wasm-powered SQL transpiler for more than 30 SQL dialects \[*MIT License*\] (⭐️1032)
   - [uasi/decone](https://github.com/uasi/decone) - Decrypt 1Password vault \[*MIT License*\] (⭐️3) 
@@ -612,13 +612,13 @@ Total starred repositories: `589`
 
 ## SMT
 
-  - [adafruit/Adafruit_CAD_Parts](https://github.com/adafruit/Adafruit_CAD_Parts) - CAD files for various boards, components and parts \[*MIT License*\] (⭐️1568) 
+  - [adafruit/Adafruit_CAD_Parts](https://github.com/adafruit/Adafruit_CAD_Parts) - CAD files for various boards, components and parts \[*MIT License*\] (⭐️1569) 
 
 **[⬆ back to top](#contents)**
 
 ## Sass
 
-  - [Weilbyte/PVEDiscordDark](https://github.com/Weilbyte/PVEDiscordDark) - A Discord-like dark theme for the Proxmox Web UI. \[*MIT License*\] (⭐️2534) 
+  - [Weilbyte/PVEDiscordDark](https://github.com/Weilbyte/PVEDiscordDark) - A Discord-like dark theme for the Proxmox Web UI. \[*MIT License*\] (⭐️2533) 
 
 **[⬆ back to top](#contents)**
 
@@ -630,27 +630,27 @@ Total starred repositories: `589`
 
 ## Shell
 
-  - [adonno/tagreader](https://github.com/adonno/tagreader) - Simple to build/use NFC tag reader, specially created for Home Assistant \[*GNU GPLv3*\] (⭐️1628)
+  - [adonno/tagreader](https://github.com/adonno/tagreader) - Simple to build/use NFC tag reader, specially created for Home Assistant \[*GNU GPLv3*\] (⭐️1629)
   - [alestic/lambdash](https://github.com/alestic/lambdash) - Lambda shell - Run sh commands inside AWS Lambda environment \[*Apache License 2.0*\] (⭐️528)
   - [art-institute-of-chicago/aic-bash](https://github.com/art-institute-of-chicago/aic-bash) - A bash script to query our API for public domain artworks and render them as ASCII art \[*GNU AGPLv3*\] (⭐️182)
   - [bobthecow/git-flow-completion](https://github.com/bobthecow/git-flow-completion) - Bash, Zsh and fish completion support for git-flow. \[*MIT License*\] (⭐️2785)
   - [cbowns/fitbit](https://github.com/cbowns/fitbit) - Improvements to the Fitbit software on OS X (⭐️26)
-  - [d3/d3](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: \[*ISC License*\] (⭐️114118)
-  - [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) - 📖 A collection of pure bash alternatives to external processes. \[*MIT License*\] (⭐️41706) *Archived!*
-  - [hendricius/the-bread-code](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way. \[*MIT License*\] (⭐️4149)
+  - [d3/d3](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: \[*ISC License*\] (⭐️114126)
+  - [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) - 📖 A collection of pure bash alternatives to external processes. \[*MIT License*\] (⭐️41704) *Archived!*
+  - [hendricius/the-bread-code](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way. \[*MIT License*\] (⭐️4150)
   - [henrik-muehe/docker-ssh](https://github.com/henrik-muehe/docker-ssh) - SSH into all local Docker containers by name. (⭐️84)
   - [HJewkes/dotfiles](https://github.com/HJewkes/dotfiles) - Personal dotfiles fork (⭐️2)
   - [holman/dotfiles](https://github.com/holman/dotfiles) - @holman does dotfiles \[*MIT License*\] (⭐️7797)
   - [jabyrd3/beepberry-sidebutton-helper](https://github.com/jabyrd3/beepberry-sidebutton-helper) - Install script to add some programmable-button functionality to beepberry (⭐️9)
   - [jwiegley/git-scripts](https://github.com/jwiegley/git-scripts) - A bunch of random scripts I've either written, downloaded or clipped from #git. (⭐️1371)
   - [kchristensen/udm-le](https://github.com/kchristensen/udm-le) - Let's Encrypt support for Ubiquiti UniFi OS \[*MIT License*\] (⭐️772)
-  - [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) - :wrench: .files, including ~/.macos — sensible hacker defaults for macOS \[*MIT License*\] (⭐️31529)
-  - [mattpocock/skills](https://github.com/mattpocock/skills) - Skills for Real Engineers. Straight from my .agents directory. \[*MIT License*\] (⭐️345093)
+  - [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) - :wrench: .files, including ~/.macos — sensible hacker defaults for macOS \[*MIT License*\] (⭐️31530)
+  - [mattpocock/skills](https://github.com/mattpocock/skills) - Skills for Real Engineers. Straight from my .agents directory. \[*MIT License*\] (⭐️345700)
   - [maxkratz/github2gitea-mirror](https://github.com/maxkratz/github2gitea-mirror) - Mirror GitHub single repos/users/orgas/starred repos to a Gitea or Forgejo instance. \[*GNU AGPLv3*\] (⭐️100)
-  - [nvie/gitflow](https://github.com/nvie/gitflow) - Git extensions to provide high-level repository operations for Vincent Driessen's branching model. (⭐️26748) *Archived!*
+  - [nvie/gitflow](https://github.com/nvie/gitflow) - Git extensions to provide high-level repository operations for Vincent Driessen's branching model. (⭐️26747) *Archived!*
   - [PrimePoobah/Pihole_V6_Lets_Encrypt_SSL_Setup_Script](https://github.com/PrimePoobah/Pihole_V6_Lets_Encrypt_SSL_Setup_Script) -  \[*MIT License*\] (⭐️7)
-  - [pyenv/pyenv](https://github.com/pyenv/pyenv) - Simple Python version management \[*MIT License*\] (⭐️45195)
-  - [rbenv/rbenv](https://github.com/rbenv/rbenv) - Manage your app's Ruby environment \[*MIT License*\] (⭐️16757)
+  - [pyenv/pyenv](https://github.com/pyenv/pyenv) - Simple Python version management \[*MIT License*\] (⭐️45193)
+  - [rbenv/rbenv](https://github.com/rbenv/rbenv) - Manage your app's Ruby environment \[*MIT License*\] (⭐️16758)
   - [rbenv/ruby-build](https://github.com/rbenv/ruby-build) - A tool to download, compile, and install Ruby on Unix-like systems. \[*MIT License*\] (⭐️3991)
   - [romkey/pdxhackerspace-exit-poll](https://github.com/romkey/pdxhackerspace-exit-poll) - ESPHome/Home Assistant-based exit dashboard used at PDX Hackerspace \[*MIT License*\] (⭐️1)
   - [shellfire-dev/shellfire](https://github.com/shellfire-dev/shellfire) - A repository of namespaced, composable shell (bash, sh and dash) function libraries. Takes aware the pain of shell scripting, making it robust and reusable. Includes secure curl usage, JSON, XML and Debian control file parsers, dependency documentation via attributes, and more. Batteries ARE included. (⭐️1224)
@@ -661,7 +661,7 @@ Total starred repositories: `589`
   - [tmux-plugins/tpm](https://github.com/tmux-plugins/tpm) - Tmux Plugin Manager \[*MIT License*\] (⭐️15229)
   - [unifi-utilities/unifi-common](https://github.com/unifi-utilities/unifi-common) - UniFi Common - on_boot.d \[*GNU GPLv3*\] (⭐️4397)
   - [wfxr/forgit](https://github.com/wfxr/forgit) - :zzz: A utility tool powered by fzf for using git interactively. \[*MIT License*\] (⭐️5100)
-  - [zsh-users/zsh-completions](https://github.com/zsh-users/zsh-completions) - Additional completion definitions for Zsh. (⭐️7931) 
+  - [zsh-users/zsh-completions](https://github.com/zsh-users/zsh-completions) - Additional completion definitions for Zsh. (⭐️7933) 
 
 **[⬆ back to top](#contents)**
 
@@ -679,17 +679,17 @@ Total starred repositories: `589`
 ## Swift
 
   - [blinksh/blink](https://github.com/blinksh/blink) - Blink Mobile Shell for iOS (Mosh based) \[*GNU GPLv3*\] (⭐️7040)
-  - [Caldis/Mos](https://github.com/Caldis/Mos) - 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS (⭐️22120)
-  - [cavoco/Preview3MF](https://github.com/cavoco/Preview3MF) - macOS Quick Look extension for .3mf files — press Space in Finder for a 3D preview and rendered thumbnails, no slicer needed. \[*MIT License*\] (⭐️53)
-  - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook \[*Apache License 2.0*\] (⭐️7499)
+  - [Caldis/Mos](https://github.com/Caldis/Mos) - 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS (⭐️22126)
+  - [cavoco/Preview3MF](https://github.com/cavoco/Preview3MF) - macOS Quick Look extension for .3mf files — press Space in Finder for a 3D preview and rendered thumbnails, no slicer needed. \[*MIT License*\] (⭐️54)
+  - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook \[*Apache License 2.0*\] (⭐️7500)
   - [itaybre/CameraController](https://github.com/itaybre/CameraController) - 📷 Control USB Cameras from an app \[*GNU GPLv3*\] (⭐️1776)
-  - [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Powerful menu bar manager for macOS \[*GNU GPLv3*\] (⭐️30198)
-  - [mczachurski/wallpapper](https://github.com/mczachurski/wallpapper) - :computer: Console application for creating dynamic wallpapers for macOS Mojave and newer \[*MIT License*\] (⭐️3447)
-  - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) - AeroSpace is an i3-like tiling window manager for macOS \[*MIT License*\] (⭐️24107)
-  - [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. \[*GNU AGPLv3*\] (⭐️14362)
+  - [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Powerful menu bar manager for macOS \[*GNU GPLv3*\] (⭐️30204)
+  - [mczachurski/wallpapper](https://github.com/mczachurski/wallpapper) - :computer: Console application for creating dynamic wallpapers for macOS Mojave and newer \[*MIT License*\] (⭐️3446)
+  - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) - AeroSpace is an i3-like tiling window manager for macOS \[*MIT License*\] (⭐️24113)
+  - [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. \[*GNU AGPLv3*\] (⭐️14363)
   - [swiftbar/SwiftBar](https://github.com/swiftbar/SwiftBar) - Powerful macOS menu bar customization tool \[*MIT License*\] (⭐️4880)
   - [tomtaylor/satellite-eyes](https://github.com/tomtaylor/satellite-eyes) - Mac OS X app to automatically set your desktop wallpaper to the satellite view overhead. (⭐️684)
-  - [vapor/vapor](https://github.com/vapor/vapor) - 💧 A server-side Swift HTTP web framework. \[*MIT License*\] (⭐️26227)
+  - [vapor/vapor](https://github.com/vapor/vapor) - 💧 A server-side Swift HTTP web framework. \[*MIT License*\] (⭐️26226)
   - [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡ \[*GNU GPLv3*\] (⭐️3575)
   - [ymlaine/TouchscreenDriver](https://github.com/ymlaine/TouchscreenDriver) - macOS driver for Corsair Xeneon Edge touchscreen (⭐️8) 
 
@@ -700,53 +700,53 @@ Total starred repositories: `589`
   - [anas-araid/vscode-infinite-workspace](https://github.com/anas-araid/vscode-infinite-workspace) - a figma-like vscode infinite workspace (⭐️266)
   - [antfu/node-modules-inspector](https://github.com/antfu/node-modules-inspector) - Interactive UI for local node modules inspection \[*MIT License*\] (⭐️2986)
   - [BCsabaEngine/svelteesp32](https://github.com/BCsabaEngine/svelteesp32) - Pack any Svelte, React, Angular, or Vue app into a single C++ header. Serve it straight from ESP32/ESP8266 flash — gzip compressed, ETag cached, OTA-ready. \[*MIT License*\] (⭐️259)
-  - [CNCKitchen/ScanRuler](https://github.com/CNCKitchen/ScanRuler) -  \[*GNU AGPLv3*\] (⭐️1354)
+  - [CNCKitchen/ScanRuler](https://github.com/CNCKitchen/ScanRuler) -  \[*GNU AGPLv3*\] (⭐️1366)
   - [dendianugerah/velld](https://github.com/dendianugerah/velld) - a database backup management and automation tool \[*MIT License*\] (⭐️467)
   - [diegomura/react-pdf](https://github.com/diegomura/react-pdf) - 📄  Create PDF files using React \[*MIT License*\] (⭐️16876)
-  - [elastic/kibana](https://github.com/elastic/kibana) - Your window into all of your data (⭐️21418)
+  - [elastic/kibana](https://github.com/elastic/kibana) - Your window into all of your data (⭐️21423)
   - [elgatosf/streamdeck-plugin-samples](https://github.com/elgatosf/streamdeck-plugin-samples) - Sample code illustrating the Stream Deck SDK. \[*MIT License*\] (⭐️72)
-  - [extension-js/extension.js](https://github.com/extension-js/extension.js) - The cross-browser extension framework. \[*MIT License*\] (⭐️5230)
+  - [extension-js/extension.js](https://github.com/extension-js/extension.js) - The cross-browser extension framework. \[*MIT License*\] (⭐️5231)
   - [FinNLP/en-inflectors](https://github.com/FinNLP/en-inflectors) - 📦 English inflection library for noun (plural to singular and singular to plural), verb (gerund, present & past) and adjectives (comparative & superlative) transformations/conjugation. \[*MIT License*\] (⭐️347)
-  - [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) - Full-sized drag & drop event calendar in JavaScript \[*MIT License*\] (⭐️20833)
-  - [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) - The open source frontend for GitBook doc sites \[*GNU GPLv3*\] (⭐️29125)
+  - [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) - Full-sized drag & drop event calendar in JavaScript \[*MIT License*\] (⭐️20837)
+  - [GitbookIO/gitbook](https://github.com/GitbookIO/gitbook) - The open source frontend for GitBook doc sites \[*GNU GPLv3*\] (⭐️29126)
   - [glideapps/glide-data-grid](https://github.com/glideapps/glide-data-grid) - 🚀 Glide Data Grid is a no compromise, outrageously fast react data grid with rich rendering, first class accessibility, and full TypeScript support. \[*MIT License*\] (⭐️5467)
-  - [GoogleChromeLabs/comlink](https://github.com/GoogleChromeLabs/comlink) - Comlink makes WebWorkers enjoyable. \[*Apache License 2.0*\] (⭐️12822)
+  - [GoogleChromeLabs/comlink](https://github.com/GoogleChromeLabs/comlink) - Comlink makes WebWorkers enjoyable. \[*Apache License 2.0*\] (⭐️12823)
   - [graffle-js/graffle](https://github.com/graffle-js/graffle) - Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere. \[*MIT License*\] (⭐️6115)
-  - [homebridge/homebridge-config-ui-x](https://github.com/homebridge/homebridge-config-ui-x) - The Homebridge UI. Monitor, configure and backup Homebridge from a browser. \[*MIT License*\] (⭐️2819)
-  - [immich-app/immich](https://github.com/immich-app/immich) - High performance self-hosted photo and video management solution. \[*GNU AGPLv3*\] (⭐️121228)
+  - [homebridge/homebridge-config-ui-x](https://github.com/homebridge/homebridge-config-ui-x) - The Homebridge UI. Monitor, configure and backup Homebridge from a browser. \[*MIT License*\] (⭐️2817)
+  - [immich-app/immich](https://github.com/immich-app/immich) - High performance self-hosted photo and video management solution. \[*GNU AGPLv3*\] (⭐️121293)
   - [jakobwesthoff/divoom-pixoo-max-nodejs](https://github.com/jakobwesthoff/divoom-pixoo-max-nodejs) - A reverse engineering experiment of the Divoom Pixoo Max Bluetooth protocol in nodejs (⭐️8)
   - [jontg/homebridge-garage-nexx](https://github.com/jontg/homebridge-garage-nexx) - Homebridge plugin for managing Nexx Garage Doors \[*Apache License 2.0*\] (⭐️2) *Archived!*
   - [jontg/jarvis-credential-manager](https://github.com/jontg/jarvis-credential-manager) -  (⭐️2)
   - [jycouet/kitql](https://github.com/jycouet/kitql) - A set of standalone tools to SpeedRun WebApps! \[*MIT License*\] (⭐️452)
-  - [KaTeX/KaTeX](https://github.com/KaTeX/KaTeX) - Fast math typesetting for the web. \[*MIT License*\] (⭐️20604)
-  - [kiibohd/configurator](https://github.com/kiibohd/configurator) - Client-side component of the configurator \[*GNU GPLv3*\] (⭐️206)
-  - [koush/scrypted](https://github.com/koush/scrypted) - Scrypted is a high performance video integration and automation platform (⭐️6086)
+  - [KaTeX/KaTeX](https://github.com/KaTeX/KaTeX) - Fast math typesetting for the web. \[*MIT License*\] (⭐️20609)
+  - [kiibohd/configurator](https://github.com/kiibohd/configurator) - Client-side component of the configurator \[*GNU GPLv3*\] (⭐️205)
+  - [koush/scrypted](https://github.com/koush/scrypted) - Scrypted is a high performance video integration and automation platform (⭐️6088)
   - [launchdarkly/openfeature-node-server](https://github.com/launchdarkly/openfeature-node-server) - An open feature provider for the LaunchDarkly node SDK. (⭐️13) *Archived!*
-  - [louislam/dockge](https://github.com/louislam/dockge) - A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager \[*MIT License*\] (⭐️25002)
+  - [louislam/dockge](https://github.com/louislam/dockge) - A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager \[*MIT License*\] (⭐️25010)
   - [mmiscool/BREP.io](https://github.com/mmiscool/BREP.io) - BREP kernel from scratch using triangle meshes with BREP type topology  (⭐️263)
   - [mweidner037/list-positions](https://github.com/mweidner037/list-positions) - Efficient "positions" for lists and text - enabling rich documents and collaboration \[*MIT License*\] (⭐️87)
-  - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. \[*MIT License*\] (⭐️31260)
-  - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. \[*Apache License 2.0*\] (⭐️111978)
-  - [nhn/tui.calendar](https://github.com/nhn/tui.calendar) - 🍞📅A JavaScript calendar that has everything you need. \[*MIT License*\] (⭐️12672) *Archived!*
-  - [Olen/lovelace-flower-card](https://github.com/Olen/lovelace-flower-card) - Lovelace Flower Card to match the custom plant integration \[*GNU GPLv3*\] (⭐️527)
-  - [onecli/onecli](https://github.com/onecli/onecli) - OneCLI is an open-source vault for the keys your AI agents use. \[*Apache License 2.0*\] (⭐️3686)
-  - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work \[*MIT License*\] (⭐️121180)
-  - [pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp) - Turn a path string such as `/user/:name` into a regular expression \[*MIT License*\] (⭐️8614)
+  - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. \[*MIT License*\] (⭐️31268)
+  - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. \[*Apache License 2.0*\] (⭐️112074)
+  - [nhn/tui.calendar](https://github.com/nhn/tui.calendar) - 🍞📅A JavaScript calendar that has everything you need. \[*MIT License*\] (⭐️12673) *Archived!*
+  - [Olen/lovelace-flower-card](https://github.com/Olen/lovelace-flower-card) - Lovelace Flower Card to match the custom plant integration \[*GNU GPLv3*\] (⭐️528)
+  - [onecli/onecli](https://github.com/onecli/onecli) - OneCLI is an open-source vault for the keys your AI agents use. \[*Apache License 2.0*\] (⭐️3687)
+  - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work \[*MIT License*\] (⭐️121350)
+  - [pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp) - Turn a path string such as `/user/:name` into a regular expression \[*MIT License*\] (⭐️8615)
   - [rianadon/Cosmos-Keyboards](https://github.com/rianadon/Cosmos-Keyboards) - Taking Keyboards to the Final Frontier \[*GNU AGPLv3*\] (⭐️691)
   - [RomRider/node-divoom-timebox-evo](https://github.com/RomRider/node-divoom-timebox-evo) - A node module to generate messages for the Divoom Timebox Evo compatible with the module bluetooth-serial-port (https://github.com/eelcocramer/node-bluetooth-serial-port) \[*MIT License*\] (⭐️145)
-  - [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump  \[*MIT License*\] (⭐️12280)
+  - [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump  \[*MIT License*\] (⭐️12300)
   - [sindresorhus/pageres](https://github.com/sindresorhus/pageres) - Capture website screenshots \[*MIT License*\] (⭐️9727)
   - [souvikinator/notion-to-md](https://github.com/souvikinator/notion-to-md) - Convert Notion pages, blocks, or entire lists into any format: Markdown, MDX, JSX, HTML, LaTeX, and more. A powerful Notion conversion engine that lets you write once in Notion and publish seamlessly anywhere, in any format. Compatible with your favorite CMS, workflow, static site generator, and beyond. \[*MIT License*\] (⭐️1740)
   - [sqlectron/sqlectron](https://github.com/sqlectron/sqlectron) - A simple and lightweight SQL client desktop with cross database and platform support. \[*MIT License*\] (⭐️4757)
-  - [statelyai/xstate](https://github.com/statelyai/xstate) - State machines, statecharts, and actors for complex logic \[*MIT License*\] (⭐️30640)
-  - [storytold/autocraft](https://github.com/storytold/autocraft) -  \[*Apache License 2.0*\] (⭐️411)
+  - [statelyai/xstate](https://github.com/statelyai/xstate) - State machines, statecharts, and actors for complex logic \[*MIT License*\] (⭐️30644)
+  - [storytold/autocraft](https://github.com/storytold/autocraft) -  \[*Apache License 2.0*\] (⭐️414)
   - [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your data. Built to scale with Django and React. \[*MIT License*\] (⭐️17029)
   - [then/then-request](https://github.com/then/then-request) - A request library that returns promises, inspired by request \[*MIT License*\] (⭐️240)
-  - [throwaway31265/free-sleep](https://github.com/throwaway31265/free-sleep) - Open source app to control jailbroken 8 sleep pods on LAN  (⭐️1024)
-  - [TypeCellOS/BlockNote](https://github.com/TypeCellOS/BlockNote) - A React Rich Text Editor that's block-based (Notion style) and extensible. Built on top of Prosemirror and Tiptap. (⭐️10442)
+  - [throwaway31265/free-sleep](https://github.com/throwaway31265/free-sleep) - Open source app to control jailbroken 8 sleep pods on LAN  (⭐️1027)
+  - [TypeCellOS/BlockNote](https://github.com/TypeCellOS/BlockNote) - A React Rich Text Editor that's block-based (Notion style) and extensible. Built on top of Prosemirror and Tiptap. (⭐️10443)
   - [usetrmnl/inker](https://github.com/usetrmnl/inker) - BYOS server written in TypeScript / React / Prisma (⭐️151)
-  - [vercel/hyper](https://github.com/vercel/hyper) - A terminal built on web technologies \[*MIT License*\] (⭐️44730) *Archived!*
-  - [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) - A terminal for the web \[*MIT License*\] (⭐️21423)
+  - [vercel/hyper](https://github.com/vercel/hyper) - A terminal built on web technologies \[*MIT License*\] (⭐️44729) *Archived!*
+  - [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) - A terminal for the web \[*MIT License*\] (⭐️21429)
   - [xtoolbox/lckiconverter](https://github.com/xtoolbox/lckiconverter) - A browser extension to convert LCEDA.cn (aka easyeda.com) component to KiCad format \[*MIT License*\] (⭐️169) 
 
 **[⬆ back to top](#contents)**
@@ -754,28 +754,28 @@ Total starred repositories: `589`
 ## Unknown
 
   - [appfruits/RotarySensor](https://github.com/appfruits/RotarySensor) - This ULP for Eagle CAD creates a rotary capacitive touch sensor that allows for click wheel kind input. It's compatible with Atmels QTouch technology. (⭐️9)
-  - [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) - A curated list of amazingly awesome open-source sysadmin resources. (⭐️35935)
+  - [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) - A curated list of amazingly awesome open-source sysadmin resources. (⭐️35943)
   - [azat-co/50-ts](https://github.com/azat-co/50-ts) - 50 TypeScript F*ck Ups Book: 50 Subtle Mistakes to Screw Your TypeScript Code, and How to Avoid and Fix Them to Write Extraordinary Software for Web \[*MIT License*\] (⭐️219)
   - [beeper/self-host](https://github.com/beeper/self-host) - Learn how to self-host Beeper \[*Apache License 2.0*\] (⭐️1066) *Archived!*
   - [beriberikix/zephyr-vscode-example](https://github.com/beriberikix/zephyr-vscode-example) - An example configuration for setting up Visual Studio Code for Zephyr application development \[*Apache License 2.0*\] (⭐️120)
-  - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems \[*MIT License*\] (⭐️76393)
+  - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems \[*MIT License*\] (⭐️76418)
   - [brettwejrowski/pii-scrub-problem](https://github.com/brettwejrowski/pii-scrub-problem) -  (⭐️2)
-  - [cdnjs/cdnjs](https://github.com/cdnjs/cdnjs) - 🤖 CDN assets - The #1 free and open source CDN built to make life easier for developers. \[*MIT License*\] (⭐️10736)
-  - [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL \[*Creative Commons Zero v1.0 Universal*\] (⭐️15190)
+  - [cdnjs/cdnjs](https://github.com/cdnjs/cdnjs) - 🤖 CDN assets - The #1 free and open source CDN built to make life easier for developers. \[*MIT License*\] (⭐️10737)
+  - [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL \[*Creative Commons Zero v1.0 Universal*\] (⭐️15192)
   - [christiannaths/redacted-font](https://github.com/christiannaths/redacted-font) - Keep your wireframes free of distracting Lorem Ipsum. \[*SIL Open Font License 1.1*\] (⭐️5405)
   - [cutting-room-floor/mapsonastick](https://github.com/cutting-room-floor/mapsonastick) - DEPRECATED: See TileStream and MapBox for iPad (⭐️12)
-  - [davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) - A curated list of Web Performance Optimization.  \[*MIT License*\] (⭐️9229)
+  - [davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) - A curated list of Web Performance Optimization.  \[*MIT License*\] (⭐️9230)
   - [deplorableword/textmate-solarized](https://github.com/deplorableword/textmate-solarized) - TextMate theme for Solarized (⭐️436)
   - [developmentseed/openlayers_themes](https://github.com/developmentseed/openlayers_themes) -  \[*Modified BSD License*\] (⭐️63)
   - [dsboulder/query_reviewer](https://github.com/dsboulder/query_reviewer) - This rails plugin not only runs "EXPLAIN" before each of your select queries in development, but provides a small DIV in the rendered output of each page with the summary of query warnings that it analyzed. (⭐️444)
   - [egradman/facelogger](https://github.com/egradman/facelogger) - the facelogger (⭐️15)
   - [FreeYourStream/freedeck-hardware](https://github.com/FreeYourStream/freedeck-hardware) - all the stuff you need to build your own FreeDeck (⭐️776)
   - [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) - :house: My Home Assistant configuration, a bit different that others :) Be sure to :star2: this repository for updates! \[*MIT License*\] (⭐️2048)
-  - [kahun/awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) - A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. (⭐️24366)
+  - [kahun/awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) - A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. (⭐️24365)
   - [kane5432/LED_Light_Bar](https://github.com/kane5432/LED_Light_Bar) -  \[*MIT License*\] (⭐️11)
   - [khronimo/MiFloraDB](https://github.com/khronimo/MiFloraDB) -  \[*GNU GPLv3*\] (⭐️171)
-  - [matheusfelipeog/beautiful-docs](https://github.com/matheusfelipeog/beautiful-docs) - Pointers to useful, well-written, and otherwise beautiful documentation. \[*MIT License*\] (⭐️9554)
-  - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses) - :books: List of awesome university courses for learning Computer Science! (⭐️73571)
+  - [matheusfelipeog/beautiful-docs](https://github.com/matheusfelipeog/beautiful-docs) - Pointers to useful, well-written, and otherwise beautiful documentation. \[*MIT License*\] (⭐️9555)
+  - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses) - :books: List of awesome university courses for learning Computer Science! (⭐️73598)
   - [sedmenti/Orbion_3D_Space_Mouse](https://github.com/sedmenti/Orbion_3D_Space_Mouse) - 3D Space Mouse DIY easy to build at home (⭐️1243)
   - [SFMOCI/openlaw](https://github.com/SFMOCI/openlaw) - Downloading, cloning, forking or using these files in any way indicates that you've read and accept the terms of use in the enclosed notice. \[*MIT License*\] (⭐️110)
   - [shildner/viking-metal-death-glogg](https://github.com/shildner/viking-metal-death-glogg) - The 3rd best glögg in Andersonville \[*GNU GPLv2*\] (⭐️25)
@@ -792,7 +792,7 @@ Total starred repositories: `589`
 
 ## Vim Script
 
-  - [altercation/solarized](https://github.com/altercation/solarized) - precision color scheme for multiple applications (terminal, vim, etc.) with both dark/light modes \[*MIT License*\] (⭐️16020)
+  - [altercation/solarized](https://github.com/altercation/solarized) - precision color scheme for multiple applications (terminal, vim, etc.) with both dark/light modes \[*MIT License*\] (⭐️16021)
   - [jbranchaud/til](https://github.com/jbranchaud/til) - :memo: Today I Learned \[*MIT License*\] (⭐️14177)
   - [oscardelben/dot-files](https://github.com/oscardelben/dot-files) - My dot files (⭐️4)
   - [preservim/nerdtree](https://github.com/preservim/nerdtree) - A tree explorer plugin for vim. \[*Do What The F*ck You Want To Public License*\] (⭐️20090)
@@ -802,7 +802,7 @@ Total starred repositories: `589`
 
 ## Vue
 
-  - [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) - Mobile application for Audiobookshelf \[*GNU GPLv3*\] (⭐️2870) 
+  - [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) - Mobile application for Audiobookshelf \[*GNU GPLv3*\] (⭐️2871) 
 
 **[⬆ back to top](#contents)**
 
